@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-11-29T09:02:19+00:00",
+ "diperbarui": "2026-11-29T09:17:25+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 28,
+   "menit": 43,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 28,
+   "menit": 43,
    "file": "00 SOP Antigravity/PROMPT.md"
   },
   "seno": {
    "status": "kerja",
-   "menit": 35,
+   "menit": 50,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "kerja",
-   "menit": 35,
+   "menit": 50,
    "file": "01 Website/santrigo-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 2799,
+   "menit": 2814,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 5214,
+   "menit": 5229,
    "file": "01 Website/santrigo-app/src/pages/ArticlesPage.tsx"
   },
   "nadia": {
    "status": "kerja",
-   "menit": 36,
+   "menit": 51,
    "file": "01 Website/santrigo-seo/thumbnails/cara-menentukan-target-pasar-usaha-kecil/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 79,
+   "menit": 94,
    "file": "02 Media Sosial/Santrigo/Threads/Nimbrung/2026-11-29.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 9599,
+   "menit": 9614,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 9753,
+   "menit": 9768,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 2614,
+   "menit": 2629,
    "file": "03 Bisnis & Strategi/follow-up-leads-kuis/email-01-follow-up.md"
   }
  },
