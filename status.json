@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-11-29T10:32:46+00:00",
+ "diperbarui": "2026-11-29T14:31:41+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "kerja",
-   "menit": 0,
+   "status": "istirahat",
+   "menit": 239,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "kerja",
-   "menit": 15,
+   "status": "istirahat",
+   "menit": 254,
    "file": "00 SOP Antigravity/latihan/2026-11-29/07-cek-terbit-santrigo.md"
   },
   "seno": {
-   "status": "kerja",
-   "menit": 10,
+   "status": "istirahat",
+   "menit": 249,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "kerja",
-   "menit": 10,
+   "status": "istirahat",
+   "menit": 249,
    "file": "01 Website/santrigo-seo/log-automasi.md"
   },
   "bima": {
-   "status": "kerja",
-   "menit": 10,
+   "status": "istirahat",
+   "menit": 249,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
-   "status": "kerja",
-   "menit": 22,
+   "status": "istirahat",
+   "menit": 261,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 126,
+   "menit": 365,
    "file": "01 Website/santrigo-seo/thumbnails/cara-menentukan-target-pasar-usaha-kecil/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 169,
+   "menit": 408,
    "file": "02 Media Sosial/Santrigo/Threads/Nimbrung/2026-11-29.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 9690,
+   "menit": 9929,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 9844,
+   "menit": 10083,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 2704,
+   "menit": 2943,
    "file": "03 Bisnis & Strategi/follow-up-leads-kuis/email-01-follow-up.md"
   }
  },
