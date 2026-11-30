@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-11-30T01:24:30+00:00",
+ "diperbarui": "2026-11-30T03:32:01+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 891,
+   "menit": 1019,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "istirahat",
-   "menit": 907,
-   "file": "00 SOP Antigravity/latihan/2026-11-29/07-cek-terbit-santrigo.md"
+   "status": "kerja",
+   "menit": 0,
+   "file": "00 SOP Antigravity/latihan/2026-11-30/post-4179-thumb.json"
   },
   "seno": {
-   "status": "istirahat",
-   "menit": 902,
+   "status": "kerja",
+   "menit": 7,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "istirahat",
-   "menit": 902,
-   "file": "01 Website/santrigo-seo/log-automasi.md"
+   "status": "kerja",
+   "menit": 6,
+   "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 902,
+   "menit": 1029,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 913,
+   "menit": 1041,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
-   "status": "istirahat",
-   "menit": 1018,
-   "file": "01 Website/santrigo-seo/thumbnails/cara-menentukan-target-pasar-usaha-kecil/thumbnail.jpg"
+   "status": "kerja",
+   "menit": 7,
+   "file": "01 Website/santrigo-seo/thumbnails/pengabdian-pondok-di-cv/post.json"
   },
   "putri": {
-   "status": "istirahat",
-   "menit": 1061,
-   "file": "02 Media Sosial/Santrigo/Threads/Nimbrung/2026-11-29.md"
+   "status": "kerja",
+   "menit": 7,
+   "file": "02 Media Sosial/Santrigo/Threads/Nimbrung/sudah-disetor.txt"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 10581,
+   "menit": 10709,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 10735,
+   "menit": 10863,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 3596,
+   "menit": 3723,
    "file": "03 Bisnis & Strategi/follow-up-leads-kuis/email-01-follow-up.md"
   }
  },
