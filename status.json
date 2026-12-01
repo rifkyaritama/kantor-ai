@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-01T10:31:27+00:00",
+ "diperbarui": "2026-12-01T10:46:31+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 11,
+   "menit": 27,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 12,
-   "file": "00 SOP Antigravity/README.md"
+   "menit": 3,
+   "file": "00 SOP Antigravity/13-sosmed-pribadi-rifky.md"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 121,
+   "menit": 137,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "kerja",
-   "menit": 16,
+   "menit": 31,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 2889,
+   "menit": 2904,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 2900,
+   "menit": 2915,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 118,
+   "menit": 133,
    "file": "01 Website/santrigo-seo/thumbnails/berita-bima-maroko/thumbnail.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 36,
+   "menit": 51,
    "file": "02 Media Sosial/Santrigo/Threads/PERFORMA.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 12568,
+   "menit": 12583,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 12722,
+   "menit": 12737,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 5583,
+   "menit": 5598,
    "file": "03 Bisnis & Strategi/follow-up-leads-kuis/email-01-follow-up.md"
   }
  },
