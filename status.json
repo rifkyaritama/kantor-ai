@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-01T07:45:33+00:00",
+ "diperbarui": "2026-12-01T08:00:40+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 224,
+   "menit": 239,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 265,
+   "menit": 280,
    "file": "00 SOP Antigravity/latihan/2026-12-01/03-artikel-rifky.md"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 1700,
+   "menit": 1715,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 1700,
+   "menit": 1715,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 2723,
+   "menit": 2738,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 2735,
+   "menit": 2750,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 1700,
+   "menit": 1715,
    "file": "01 Website/santrigo-seo/thumbnails/pengabdian-pondok-di-cv/post.json"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 1701,
+   "menit": 1716,
    "file": "02 Media Sosial/Santrigo/Threads/Nimbrung/sudah-disetor.txt"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 12402,
+   "menit": 12418,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 12557,
+   "menit": 12572,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 5417,
+   "menit": 5432,
    "file": "03 Bisnis & Strategi/follow-up-leads-kuis/email-01-follow-up.md"
   }
  },
