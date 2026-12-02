@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-02T02:58:04+00:00",
+ "diperbarui": "2026-12-02T03:13:46+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "istirahat",
-   "menit": 737,
+   "status": "kerja",
+   "menit": 8,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "istirahat",
-   "menit": 737,
-   "file": "00 SOP Antigravity/BELAJAR-KONTEN.md"
+   "status": "kerja",
+   "menit": 8,
+   "file": "00 SOP Antigravity/rutin.log"
   },
   "seno": {
-   "status": "istirahat",
-   "menit": 1108,
+   "status": "kerja",
+   "menit": 9,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "istirahat",
-   "menit": 1003,
-   "file": "01 Website/rifkyaritama-seo/log-automasi.md"
+   "status": "kerja",
+   "menit": 9,
+   "file": "01 Website/santrigo-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 3875,
+   "menit": 3891,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 3887,
+   "menit": 3903,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
-   "status": "istirahat",
-   "menit": 1104,
-   "file": "01 Website/santrigo-seo/thumbnails/berita-bima-maroko/thumbnail.jpg"
+   "status": "kerja",
+   "menit": 9,
+   "file": "01 Website/santrigo-seo/thumbnails/lean-canvas-perbedaan-bmc/thumbnail.jpg"
   },
   "putri": {
-   "status": "istirahat",
-   "menit": 750,
-   "file": "02 Media Sosial/Hijaiya/README.md"
+   "status": "kerja",
+   "menit": 13,
+   "file": "02 Media Sosial/Santrigo/Threads/Nimbrung/2026-12-02.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 13555,
+   "menit": 13571,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 13709,
+   "menit": 13725,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 6569,
+   "menit": 6585,
    "file": "03 Bisnis & Strategi/follow-up-leads-kuis/email-01-follow-up.md"
   }
  },
