@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-03T06:21:42+00:00",
+ "diperbarui": "2026-12-03T06:36:46+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 78,
+   "menit": 93,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 128,
+   "menit": 143,
    "file": "00 SOP Antigravity/02-artikel-santrigo.md"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 128,
+   "menit": 143,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 128,
+   "menit": 143,
    "file": "01 Website/santrigo-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 1205,
+   "menit": 1220,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 5531,
+   "menit": 5546,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 311,
+   "menit": 326,
    "file": "01 Website/santrigo-seo/thumbnails/berita-fehima-walisongo-tahfiz-makkah/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 320,
+   "menit": 335,
    "file": "02 Media Sosial/Santrigo/Threads/Nimbrung/2026-12-03.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 15199,
+   "menit": 15214,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 15353,
+   "menit": 15368,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 8213,
+   "menit": 8228,
    "file": "03 Bisnis & Strategi/follow-up-leads-kuis/email-01-follow-up.md"
   }
  },
