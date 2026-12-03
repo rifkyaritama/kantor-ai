@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-03T09:07:36+00:00",
+ "diperbarui": "2026-12-03T09:22:41+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 3,
+   "menit": 0,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 294,
+   "menit": 309,
    "file": "00 SOP Antigravity/02-artikel-santrigo.md"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 294,
+   "menit": 309,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 294,
+   "menit": 309,
    "file": "01 Website/santrigo-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 1371,
+   "menit": 1386,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 5697,
+   "menit": 5712,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 477,
+   "menit": 492,
    "file": "01 Website/santrigo-seo/thumbnails/berita-fehima-walisongo-tahfiz-makkah/thumbnail.jpg"
   },
   "putri": {
-   "status": "kerja",
-   "menit": 3,
-   "file": "02 Media Sosial/Santrigo/Draft Konten/2026-12-03-masjid-at-thohir-satu-nama.md"
+   "status": "istirahat",
+   "menit": 501,
+   "file": "02 Media Sosial/Santrigo/Threads/Nimbrung/2026-12-03.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 15365,
+   "menit": 15380,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 15519,
+   "menit": 15534,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 8379,
+   "menit": 8394,
    "file": "03 Bisnis & Strategi/follow-up-leads-kuis/email-01-follow-up.md"
   }
  },
