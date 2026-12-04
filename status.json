@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-04T16:19:13+00:00",
+ "diperbarui": "2026-12-04T16:34:17+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "istirahat",
-   "menit": 617,
+   "status": "kerja",
+   "menit": 9,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 0,
-   "file": "00 SOP Antigravity/rutin.log"
+   "menit": 1,
+   "file": "00 SOP Antigravity/05-nimbrung-threads.md"
   },
   "seno": {
    "status": "kerja",
-   "menit": 0,
-   "file": "01 Website/santrigo-seo/antrean-artikel.md"
+   "menit": 14,
+   "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "kerja",
-   "menit": 0,
-   "file": "01 Website/santrigo-seo/log-automasi.md"
+   "menit": 14,
+   "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "kerja",
-   "menit": 0,
+   "menit": 15,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 7568,
+   "menit": 7583,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 863,
+   "menit": 878,
    "file": "01 Website/santrigo-seo/thumbnails/cara-menghitung-hpp-dan-harga-jual/thumbnail.jpg"
   },
   "putri": {
-   "status": "istirahat",
-   "menit": 866,
-   "file": "02 Media Sosial/Santrigo/Threads/Nimbrung/2026-12-04.md"
+   "status": "kerja",
+   "menit": 1,
+   "file": "02 Media Sosial/Santrigo/Threads/PERFORMA.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 17236,
+   "menit": 17251,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 17390,
+   "menit": 17405,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 10251,
+   "menit": 10266,
    "file": "03 Bisnis & Strategi/follow-up-leads-kuis/email-01-follow-up.md"
   }
  },
