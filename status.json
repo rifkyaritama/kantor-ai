@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-04T02:22:26+00:00",
+ "diperbarui": "2026-12-04T04:55:33+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "kerja",
-   "menit": 24,
+   "status": "istirahat",
+   "menit": 177,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "kerja",
-   "menit": 24,
+   "status": "istirahat",
+   "menit": 177,
    "file": "00 SOP Antigravity/rutin.log"
   },
   "seno": {
-   "status": "kerja",
-   "menit": 25,
+   "status": "istirahat",
+   "menit": 178,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "kerja",
-   "menit": 24,
+   "status": "istirahat",
+   "menit": 178,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 888,
+   "menit": 1041,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 6731,
+   "menit": 6884,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
-   "status": "kerja",
-   "menit": 27,
+   "status": "istirahat",
+   "menit": 180,
    "file": "01 Website/santrigo-seo/thumbnails/cara-menghitung-hpp-dan-harga-jual/thumbnail.jpg"
   },
   "putri": {
-   "status": "kerja",
-   "menit": 29,
+   "status": "istirahat",
+   "menit": 182,
    "file": "02 Media Sosial/Santrigo/Threads/Nimbrung/2026-12-04.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 16399,
+   "menit": 16552,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 16553,
+   "menit": 16706,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 9414,
+   "menit": 9567,
    "file": "03 Bisnis & Strategi/follow-up-leads-kuis/email-01-follow-up.md"
   }
  },
