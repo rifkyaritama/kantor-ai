@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-05T01:43:47+00:00",
+ "diperbarui": "2026-12-05T02:32:28+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "istirahat",
-   "menit": 558,
+   "status": "kerja",
+   "menit": 2,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 21,
+   "menit": 2,
    "file": "00 SOP Antigravity/rutin.log"
   },
   "seno": {
-   "status": "istirahat",
-   "menit": 563,
-   "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
+   "status": "kerja",
+   "menit": 2,
+   "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "kerja",
-   "menit": 19,
-   "file": "01 Website/rifkyaritama-seo/drafts/contoh-chat-jualan-di-whatsapp-kandidat.json"
+   "menit": 2,
+   "file": "01 Website/santrigo-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 565,
+   "menit": 613,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 8133,
+   "menit": 8181,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
    "status": "kerja",
-   "menit": 19,
-   "file": "01 Website/santrigo-seo/thumbnails/percakapan-bahasa-arab-sehari-hari-di-pondok/kontak1.jpg"
+   "menit": 4,
+   "file": "01 Website/santrigo-seo/thumbnails/percakapan-bahasa-arab-sehari-hari-di-pondok/thumbnail.jpg"
   },
   "putri": {
-   "status": "kerja",
-   "menit": 21,
+   "status": "istirahat",
+   "menit": 70,
    "file": "02 Media Sosial/Santrigo/Threads/Nimbrung/2026-12-05.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 17801,
+   "menit": 17849,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 17955,
+   "menit": 18003,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 10815,
+   "menit": 10864,
    "file": "03 Bisnis & Strategi/follow-up-leads-kuis/email-01-follow-up.md"
   }
  },
