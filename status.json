@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-06T08:01:46+00:00",
+ "diperbarui": "2026-12-06T08:16:50+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,8 +7,8 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "istirahat",
-   "menit": 1771,
+   "status": "kerja",
+   "menit": 9,
    "file": "STATUS.md"
   },
   "gemi": {
@@ -17,48 +17,48 @@
    "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
-   "status": "istirahat",
-   "menit": 1155,
-   "file": "01 Website/santrigo-seo/log-indeks.md"
+   "status": "kerja",
+   "menit": 9,
+   "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "istirahat",
-   "menit": 1187,
-   "file": "01 Website/rifkyaritama-seo/log-automasi.md"
+   "status": "kerja",
+   "menit": 9,
+   "file": "01 Website/santrigo-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 1155,
+   "menit": 1170,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 9951,
+   "menit": 9966,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
-   "status": "istirahat",
-   "menit": 1774,
-   "file": "01 Website/santrigo-seo/thumbnails/percakapan-bahasa-arab-sehari-hari-di-pondok/thumbnail.jpg"
+   "status": "kerja",
+   "menit": 11,
+   "file": "01 Website/santrigo-seo/thumbnails/tips-psikotes-kerja-untuk-lulusan-pesantren/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 1021,
+   "menit": 1036,
    "file": "02 Media Sosial/Hijaiya/README.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 19619,
+   "menit": 19634,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 19773,
+   "menit": 19788,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 5826,
+   "menit": 5841,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
