@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-05T18:25:10+00:00",
+ "diperbarui": "2026-12-06T07:46:32+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 955,
+   "menit": 1756,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "istirahat",
-   "menit": 105,
-   "file": "00 SOP Antigravity/README.md"
+   "status": "kerja",
+   "menit": -1,
+   "file": "00 SOP Antigravity/.gerbang/2026-12-06-01.lewat"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 338,
+   "menit": 1140,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 371,
+   "menit": 1172,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 338,
+   "menit": 1140,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 9134,
+   "menit": 9935,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 957,
+   "menit": 1758,
    "file": "01 Website/santrigo-seo/thumbnails/percakapan-bahasa-arab-sehari-hari-di-pondok/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 204,
+   "menit": 1006,
    "file": "02 Media Sosial/Hijaiya/README.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 18802,
+   "menit": 19603,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 18956,
+   "menit": 19757,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 5009,
+   "menit": 5810,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
