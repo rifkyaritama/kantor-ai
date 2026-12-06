@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-06T08:46:59+00:00",
+ "diperbarui": "2026-12-06T10:04:12+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "kerja",
-   "menit": 27,
+   "status": "istirahat",
+   "menit": 104,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 27,
-   "file": "00 SOP Antigravity/rutin.log"
+   "menit": 3,
+   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
-   "status": "kerja",
-   "menit": 27,
+   "status": "istirahat",
+   "menit": 104,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "kerja",
-   "menit": 27,
+   "status": "istirahat",
+   "menit": 104,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 1200,
+   "menit": 1277,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 9996,
+   "menit": 10073,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
-   "status": "kerja",
-   "menit": 41,
+   "status": "istirahat",
+   "menit": 118,
    "file": "01 Website/santrigo-seo/thumbnails/tips-psikotes-kerja-untuk-lulusan-pesantren/thumbnail.jpg"
   },
   "putri": {
-   "status": "istirahat",
-   "menit": 1066,
-   "file": "02 Media Sosial/Hijaiya/README.md"
+   "status": "kerja",
+   "menit": 0,
+   "file": "02 Media Sosial/Santrigo/Threads/Batch/2026-12-07.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 19664,
+   "menit": 19741,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 19818,
+   "menit": 19895,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 5871,
+   "menit": 5948,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
