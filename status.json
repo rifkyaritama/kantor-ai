@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-07T11:31:21+00:00",
+ "diperbarui": "2026-12-07T11:46:27+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 85,
+   "menit": 100,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 74,
+   "menit": 90,
    "file": "00 SOP Antigravity/rutin.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 74,
+   "menit": 90,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 74,
+   "menit": 90,
    "file": "01 Website/santrigo-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 74,
+   "menit": 90,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 11600,
+   "menit": 11615,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 515,
+   "menit": 530,
    "file": "01 Website/santrigo-seo/thumbnails/contoh-business-plan-sederhana/thumbnail.jpg"
   },
   "putri": {
-   "status": "istirahat",
-   "menit": 105,
-   "file": "02 Media Sosial/Santrigo/Threads/Batch/2026-12-08.md"
+   "status": "kerja",
+   "menit": 13,
+   "file": "02 Media Sosial/Hijaiya/Reference/Motion Hijaiya/savefromins.com Jumat kemarin kita belajar minta rasyada, jalan yang lurus (QS 18_10). Ujung 18_28 kebalikannya_ furutha, kebablasan. Salah satu pintunya_ salah pilih circle.__Ada yang pagi sore masih menyebut nama Allah di circle kamu_ Jan.mp4"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 21268,
+   "menit": 21283,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 21422,
+   "menit": 21437,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 7475,
+   "menit": 7490,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
