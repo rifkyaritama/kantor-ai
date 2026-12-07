@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-07T03:59:02+00:00",
+ "diperbarui": "2026-12-07T04:14:06+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "kerja",
-   "menit": 52,
+   "status": "istirahat",
+   "menit": 67,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "kerja",
-   "menit": 52,
+   "status": "istirahat",
+   "menit": 67,
    "file": "00 SOP Antigravity/rutin.log"
   },
   "seno": {
-   "status": "kerja",
-   "menit": 52,
+   "status": "istirahat",
+   "menit": 67,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "kerja",
-   "menit": 27,
+   "menit": 42,
    "file": "01 Website/santrigo-seo/drafts/percakapan-bahasa-arab-sehari-hari-di-pondok.json"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 1062,
+   "menit": 1077,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 11148,
+   "menit": 11163,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 63,
+   "menit": 78,
    "file": "01 Website/santrigo-seo/thumbnails/contoh-business-plan-sederhana/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 68,
+   "menit": 83,
    "file": "02 Media Sosial/Santrigo/Threads/Nimbrung/2026-12-07.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 20816,
+   "menit": 20831,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 20970,
+   "menit": 20985,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 7023,
+   "menit": 7038,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
