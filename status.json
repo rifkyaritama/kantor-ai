@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-08T11:42:04+00:00",
+ "diperbarui": "2026-12-08T11:57:08+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "kerja",
-   "menit": 47,
+   "status": "istirahat",
+   "menit": 62,
    "file": "ORKESTRA.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 85,
+   "menit": 100,
    "file": "00 SOP Antigravity/14-threads-hijaiya.md"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 85,
+   "menit": 100,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 85,
+   "menit": 100,
    "file": "01 Website/santrigo-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 85,
+   "menit": 100,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 13051,
+   "menit": 13066,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 517,
+   "menit": 533,
    "file": "01 Website/santrigo-seo/thumbnails/berita-al-bayan-osn-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 77,
+   "menit": 92,
    "file": "02 Media Sosial/Hijaiya/Batch/IG-2026-12-09.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 22719,
+   "menit": 22734,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 22873,
+   "menit": 22888,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 8926,
+   "menit": 8941,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
