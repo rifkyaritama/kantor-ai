@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-09T07:44:40+00:00",
+ "diperbarui": "2026-12-09T08:08:39+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 278,
+   "menit": 302,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 278,
+   "menit": 302,
    "file": "00 SOP Antigravity/rutin.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 281,
+   "menit": 305,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 279,
+   "menit": 302,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 1288,
+   "menit": 1312,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 14254,
+   "menit": 14278,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 282,
+   "menit": 306,
    "file": "01 Website/santrigo-seo/thumbnails/kesalahan-menulis-cv/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 285,
+   "menit": 309,
    "file": "02 Media Sosial/Santrigo/Threads/Nimbrung/2026-12-09.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 23922,
+   "menit": 23946,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 24076,
+   "menit": 24100,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 10128,
+   "menit": 10152,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
