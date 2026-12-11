@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T11:01:54+00:00",
+ "diperbarui": "2026-12-11T02:24:38+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "kerja",
-   "menit": 55,
+   "status": "istirahat",
+   "menit": 978,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 45,
-   "file": "00 SOP Antigravity/rutin.log"
+   "menit": 44,
+   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
-   "status": "kerja",
-   "menit": 45,
+   "status": "istirahat",
+   "menit": 968,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "kerja",
-   "menit": 45,
+   "status": "istirahat",
+   "menit": 968,
    "file": "01 Website/santrigo-seo/log-automasi.md"
   },
   "bima": {
-   "status": "kerja",
-   "menit": 45,
+   "status": "istirahat",
+   "menit": 968,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 15891,
+   "menit": 16814,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 450,
+   "menit": 1372,
    "file": "01 Website/santrigo-seo/thumbnails/berita-mbs-yogya-olympicad-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 73,
+   "menit": 996,
    "file": "02 Media Sosial/Hijaiya/Batch/2026-12-11.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 25559,
+   "menit": 26482,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 25713,
+   "menit": 26636,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 11766,
+   "menit": 12688,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
