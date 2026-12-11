@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-11T07:36:53+00:00",
+ "diperbarui": "2026-12-11T07:51:57+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 69,
+   "menit": 84,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 238,
+   "menit": 253,
    "file": "00 SOP Antigravity/rutin.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 246,
+   "menit": 261,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 238,
+   "menit": 253,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 1280,
+   "menit": 1295,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 17126,
+   "menit": 17141,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 244,
+   "menit": 259,
    "file": "01 Website/santrigo-seo/thumbnails/berita-santri-persis-tarogong-obi-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 258,
+   "menit": 274,
    "file": "02 Media Sosial/Santrigo/Threads/Nimbrung/2026-12-11.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 26794,
+   "menit": 26809,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 26948,
+   "menit": 26963,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 13001,
+   "menit": 13016,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
