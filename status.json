@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-12T02:57:44+00:00",
+ "diperbarui": "2026-12-12T07:27:39+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 534,
+   "menit": 804,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "kerja",
-   "menit": 0,
+   "status": "istirahat",
+   "menit": 181,
    "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 1001,
+   "menit": 1270,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "kerja",
-   "menit": 49,
-   "file": "01 Website/santrigo-seo/drafts/tag3.json"
+   "menit": 58,
+   "file": "01 Website/santrigo-seo/drafts/berita-riab-kreasi-2026.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 1001,
+   "menit": 1270,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 18287,
+   "menit": 18557,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 1405,
-   "file": "01 Website/santrigo-seo/thumbnails/berita-santri-persis-tarogong-obi-2026/thumbnail.jpg"
+   "menit": 118,
+   "file": "01 Website/santrigo-seo/thumbnails/skill-digital-untuk-santri/thumbnail.jpg"
   },
   "putri": {
-   "status": "kerja",
-   "menit": 16,
+   "status": "istirahat",
+   "menit": 286,
    "file": "02 Media Sosial/Santrigo/Threads/Nimbrung/2026-12-12.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 27955,
+   "menit": 28225,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 28109,
+   "menit": 28379,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 14162,
+   "menit": 14431,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
