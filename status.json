@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-13T08:24:09+00:00",
+ "diperbarui": "2026-12-13T08:39:13+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 1429,
+   "menit": 1444,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 235,
+   "menit": 250,
    "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 1430,
+   "menit": 1445,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 1430,
+   "menit": 1445,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 2767,
+   "menit": 2782,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 20053,
+   "menit": 20068,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 1614,
+   "menit": 1629,
    "file": "01 Website/santrigo-seo/thumbnails/skill-digital-untuk-santri/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 1783,
+   "menit": 1798,
    "file": "02 Media Sosial/Santrigo/Threads/Nimbrung/2026-12-12.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 29721,
+   "menit": 29736,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 29875,
+   "menit": 29890,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 15928,
+   "menit": 15943,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
