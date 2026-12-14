@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-14T07:03:44+00:00",
+ "diperbarui": "2026-12-14T07:18:53+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 115,
+   "menit": 130,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 118,
+   "menit": 133,
    "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 247,
+   "menit": 262,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 242,
+   "menit": 258,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 4127,
+   "menit": 4142,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 131,
+   "menit": 146,
    "file": "01 Website/santrigo-app/src/components/SantriCareerKit.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 246,
+   "menit": 261,
    "file": "01 Website/santrigo-seo/thumbnails/berita-al-ihsan-baron-opi-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 3142,
+   "menit": 3158,
    "file": "02 Media Sosial/Santrigo/Threads/Nimbrung/2026-12-12.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 31081,
+   "menit": 31096,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 31235,
+   "menit": 31250,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 17288,
+   "menit": 17303,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
