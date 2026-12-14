@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-14T02:47:02+00:00",
+ "diperbarui": "2026-12-14T03:02:32+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "istirahat",
-   "menit": 2532,
+   "status": "kerja",
+   "menit": 1,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 15,
-   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
+   "menit": 1,
+   "file": "00 SOP Antigravity/rutin.log"
   },
   "seno": {
-   "status": "istirahat",
-   "menit": 2532,
+   "status": "kerja",
+   "menit": 6,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "istirahat",
-   "menit": 2532,
-   "file": "01 Website/rifkyaritama-seo/log-automasi.md"
+   "status": "kerja",
+   "menit": 1,
+   "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 3870,
+   "menit": 3885,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 21156,
+   "menit": 21172,
    "file": "01 Website/santrigo-app/server/billingRoutes.ts"
   },
   "nadia": {
-   "status": "istirahat",
-   "menit": 2717,
-   "file": "01 Website/santrigo-seo/thumbnails/skill-digital-untuk-santri/thumbnail.jpg"
+   "status": "kerja",
+   "menit": 5,
+   "file": "01 Website/santrigo-seo/thumbnails/berita-al-ihsan-baron-opi-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 2886,
+   "menit": 2901,
    "file": "02 Media Sosial/Santrigo/Threads/Nimbrung/2026-12-12.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 30824,
+   "menit": 30839,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 30978,
+   "menit": 30993,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 17031,
+   "menit": 17046,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
