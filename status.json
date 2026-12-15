@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-15T17:37:33+00:00",
+ "diperbarui": "2026-12-15T17:52:39+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 317,
+   "menit": 332,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 44,
+   "menit": 59,
    "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 874,
+   "menit": 889,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 873,
+   "menit": 888,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 6200,
+   "menit": 6215,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 2205,
+   "menit": 2220,
    "file": "01 Website/santrigo-app/src/components/SantriCareerKit.tsx"
   },
   "nadia": {
    "status": "kerja",
-   "menit": 2,
-   "file": "05 Apps/studio-desain/desain/musyawarah-psychological-safety/ekspor/musyawarah-kelas-psychological-safety.pptx"
+   "menit": 1,
+   "file": "05 Apps/studio-desain/desain/elzatta-opsi3-tokoh/ekspor/elzatta-opsi-3-tokoh.pptx"
   },
   "putri": {
    "status": "kerja",
-   "menit": -1,
-   "file": "02 Media Sosial/Hijaiya/motion/pengajar-pilot/frames_render/f01305.jpg"
+   "menit": 9,
+   "file": "02 Media Sosial/Hijaiya/motion/pengajar-pilot/hijaiya-eps3-iqlab-syauqi.mp4"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 33154,
+   "menit": 33170,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 33308,
+   "menit": 33324,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 19361,
+   "menit": 19376,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
