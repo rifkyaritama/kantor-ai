@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-15T16:37:16+00:00",
+ "diperbarui": "2026-12-15T16:52:20+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 257,
+   "menit": 272,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 117,
+   "menit": 133,
    "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 813,
+   "menit": 828,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 813,
+   "menit": 828,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 6140,
+   "menit": 6155,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 2145,
+   "menit": 2160,
    "file": "01 Website/santrigo-app/src/components/SantriCareerKit.tsx"
   },
   "nadia": {
-   "status": "istirahat",
-   "menit": 290,
-   "file": "05 Apps/studio-desain/desain/elzatta-opsi3-tokoh/ekspor/elzatta-opsi-3-tokoh.pptx"
+   "status": "kerja",
+   "menit": 2,
+   "file": "05 Apps/studio-desain/desain/bahtsul-masail-analytical-thinking/ekspor/bahtsul-masail-analytical-thinking.pptx"
   },
   "putri": {
-   "status": "istirahat",
-   "menit": 412,
-   "file": "02 Media Sosial/Hijaiya/Batch/2026-12-16.md"
+   "status": "kerja",
+   "menit": 0,
+   "file": "02 Media Sosial/Hijaiya/motion/pengajar-pilot/karakter/afifah/afifah-4-mushaf.png"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 33094,
+   "menit": 33109,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 33248,
+   "menit": 33263,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 19301,
+   "menit": 19316,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
