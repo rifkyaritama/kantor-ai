@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-15T17:07:24+00:00",
+ "diperbarui": "2026-12-15T17:22:28+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 287,
+   "menit": 302,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 14,
+   "menit": 29,
    "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 843,
+   "menit": 859,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 843,
+   "menit": 858,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 6170,
+   "menit": 6185,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 2175,
+   "menit": 2190,
    "file": "01 Website/santrigo-app/src/components/SantriCareerKit.tsx"
   },
   "nadia": {
    "status": "kerja",
-   "menit": 6,
+   "menit": 4,
    "file": "05 Apps/studio-desain/desain/bahtsul-masail-analytical-thinking/ekspor/bahtsul-masail-analytical-thinking.pptx"
   },
   "putri": {
    "status": "kerja",
    "menit": 0,
-   "file": "02 Media Sosial/Hijaiya/motion/pengajar-pilot/eps3-iqlab-afifah.html"
+   "file": "02 Media Sosial/Hijaiya/motion/pengajar-pilot/eps3-iqlab-syauqi.html"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 33124,
+   "menit": 33139,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 33278,
+   "menit": 33293,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 19331,
+   "menit": 19346,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
