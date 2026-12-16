@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-16T09:00:54+00:00",
+ "diperbarui": "2026-12-16T09:15:58+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 344,
+   "menit": 359,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 318,
+   "menit": 333,
    "file": "00 SOP Antigravity/04-threads-harian.md"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 363,
+   "menit": 378,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 358,
+   "menit": 373,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 7124,
+   "menit": 7139,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 3128,
+   "menit": 3144,
    "file": "01 Website/santrigo-app/src/components/SantriCareerKit.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 327,
+   "menit": 342,
    "file": "05 Apps/studio-desain/desain/elzatta-opsi3-tokoh/ekspor/elzatta-opsi-3-tokoh.pptx"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 170,
+   "menit": 185,
    "file": "02 Media Sosial/Hijaiya/motion/pengajar-pilot/caption.txt"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 34078,
+   "menit": 34093,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 34232,
+   "menit": 34247,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 20285,
+   "menit": 20300,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
