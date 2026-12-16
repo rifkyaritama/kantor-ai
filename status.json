@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-16T03:13:32+00:00",
+ "diperbarui": "2026-12-16T03:28:39+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 11,
+   "menit": 12,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 11,
+   "menit": 12,
    "file": "00 SOP Antigravity/rutin.log"
   },
   "seno": {
    "status": "kerja",
-   "menit": 15,
+   "menit": 30,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "kerja",
-   "menit": 11,
+   "menit": 26,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 6776,
+   "menit": 6791,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 2781,
+   "menit": 2796,
    "file": "01 Website/santrigo-app/src/components/SantriCareerKit.tsx"
   },
   "nadia": {
    "status": "kerja",
-   "menit": 14,
-   "file": "01 Website/santrigo-seo/thumbnails/berita-ummul-mukminin-ksmn-2026/thumbnail.jpg"
+   "menit": 2,
+   "file": "05 Apps/studio-desain/desain/elzatta-opsi3-tokoh/ekspor/elzatta-opsi-3-tokoh.pptx"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 536,
+   "menit": 551,
    "file": "02 Media Sosial/Hijaiya/motion/pengajar-pilot/qof-kaf-afifah.html"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 33730,
+   "menit": 33746,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 33884,
+   "menit": 33900,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 19937,
+   "menit": 19952,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
