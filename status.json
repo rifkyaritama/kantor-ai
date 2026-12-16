@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-16T11:58:18+00:00",
+ "diperbarui": "2026-12-16T13:51:02+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "kerja",
-   "menit": 51,
+   "status": "istirahat",
+   "menit": 164,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 6,
-   "file": "06 Video/Clippers/proyek/santrigo-indra-pesantren-relevan/.kerja/studio.log"
+   "menit": 57,
+   "file": "06 Video/Clippers/proyek/santrigo-indra-pesantren-relevan/.kerja/props.json"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 540,
+   "menit": 653,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 536,
+   "menit": 648,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 7301,
+   "menit": 7414,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 3306,
+   "menit": 3419,
    "file": "01 Website/santrigo-app/src/components/SantriCareerKit.tsx"
   },
   "nadia": {
-   "status": "kerja",
-   "menit": 52,
+   "status": "istirahat",
+   "menit": 164,
    "file": "02 Media Sosial/Santrigo/Visual IG Santrigo/hasil/bahtsul-masail-analytical-thinking/sumber.md"
   },
   "putri": {
-   "status": "kerja",
-   "menit": 51,
+   "status": "istirahat",
+   "menit": 163,
    "file": "02 Media Sosial/Santrigo/Draft Konten/2026-12-16-santrigo-ajie-komunitas-pesantren.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 34255,
+   "menit": 34368,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 34409,
+   "menit": 34522,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 20462,
+   "menit": 20575,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
