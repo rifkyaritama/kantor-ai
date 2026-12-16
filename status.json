@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-16T02:56:38+00:00",
+ "diperbarui": "2026-12-16T03:13:32+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "istirahat",
-   "menit": 876,
+   "status": "kerja",
+   "menit": 11,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 4,
-   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
+   "menit": 11,
+   "file": "00 SOP Antigravity/rutin.log"
   },
   "seno": {
-   "status": "istirahat",
-   "menit": 1433,
+   "status": "kerja",
+   "menit": 15,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "kerja",
-   "menit": 0,
-   "file": "01 Website/santrigo-seo/drafts/hafalan-quran-di-cv.json"
+   "menit": 11,
+   "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 6759,
+   "menit": 6776,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 2764,
+   "menit": 2781,
    "file": "01 Website/santrigo-app/src/components/SantriCareerKit.tsx"
   },
   "nadia": {
    "status": "kerja",
-   "menit": 0,
-   "file": "01 Website/santrigo-seo/thumbnails/hafalan-quran-di-cv/thumbnail.jpg"
+   "menit": 14,
+   "file": "01 Website/santrigo-seo/thumbnails/berita-ummul-mukminin-ksmn-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 519,
+   "menit": 536,
    "file": "02 Media Sosial/Hijaiya/motion/pengajar-pilot/qof-kaf-afifah.html"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 33714,
+   "menit": 33730,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 33868,
+   "menit": 33884,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 19920,
+   "menit": 19937,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
