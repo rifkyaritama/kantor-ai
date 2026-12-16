@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-15T20:16:34+00:00",
+ "diperbarui": "2026-12-16T02:56:38+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 476,
+   "menit": 876,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "istirahat",
-   "menit": 203,
+   "status": "kerja",
+   "menit": 4,
    "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 1033,
+   "menit": 1433,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "istirahat",
-   "menit": 1032,
-   "file": "01 Website/santrigo-seo/log-berita.md"
+   "status": "kerja",
+   "menit": 0,
+   "file": "01 Website/santrigo-seo/drafts/hafalan-quran-di-cv.json"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 6359,
+   "menit": 6759,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 2364,
+   "menit": 2764,
    "file": "01 Website/santrigo-app/src/components/SantriCareerKit.tsx"
   },
   "nadia": {
-   "status": "istirahat",
-   "menit": 121,
-   "file": "05 Apps/studio-desain/desain/elzatta-opsi3-tokoh/ekspor/elzatta-opsi-3-tokoh.pptx"
+   "status": "kerja",
+   "menit": 0,
+   "file": "01 Website/santrigo-seo/thumbnails/hafalan-quran-di-cv/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 119,
+   "menit": 519,
    "file": "02 Media Sosial/Hijaiya/motion/pengajar-pilot/qof-kaf-afifah.html"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 33313,
+   "menit": 33714,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 33468,
+   "menit": 33868,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 19520,
+   "menit": 19920,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
