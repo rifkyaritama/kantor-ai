@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-17T12:31:45+00:00",
+ "diperbarui": "2026-12-17T12:46:49+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -13,52 +13,52 @@
   },
   "gemi": {
    "status": "kerja",
-   "menit": 8,
+   "menit": 23,
    "file": "00 SOP Antigravity/15-orkestrator-konten-santrigo.md"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 554,
+   "menit": 569,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 548,
+   "menit": 563,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 8775,
+   "menit": 8790,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 330,
+   "menit": 345,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 552,
+   "menit": 567,
    "file": "01 Website/santrigo-seo/thumbnails/berita-lubangsa-annuqayah-kaf-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "kerja",
    "menit": 0,
-   "file": "02 Media Sosial/Hijaiya/motion/hijaiya-pengajar-test/stills/crop.jpg"
+   "file": "02 Media Sosial/Santrigo/Siap Upload/santrigo-indra-pesantren-relevan/caption-tiktok.txt"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 35729,
+   "menit": 35744,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 35883,
+   "menit": 35898,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "kerja",
-   "menit": 11,
+   "menit": 1,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-001-Salam-Setara.html"
   }
  },
