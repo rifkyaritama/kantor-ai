@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-17T12:01:37+00:00",
+ "diperbarui": "2026-12-17T12:16:41+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "istirahat",
-   "menit": 518,
+   "status": "kerja",
+   "menit": 1,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 0,
+   "menit": 15,
    "file": "06 Video/Clippers/proyek/santrigo-indra-kitab-terbaik/hasil/santrigo-indra-kitab-terbaik-v1.mp4"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 524,
+   "menit": 539,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 518,
+   "menit": 533,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 8744,
+   "menit": 8759,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 300,
+   "menit": 315,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 522,
+   "menit": 537,
    "file": "01 Website/santrigo-seo/thumbnails/berita-lubangsa-annuqayah-kaf-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 0,
-   "file": "02 Media Sosial/Hijaiya/PANDUAN-KONTEN.md"
+   "menit": 1,
+   "file": "02 Media Sosial/Hijaiya/motion/hijaiya-pengajar-test/stills/sheet-video.jpg"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 35699,
+   "menit": 35714,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 35853,
+   "menit": 35868,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 21905,
+   "menit": 21920,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
