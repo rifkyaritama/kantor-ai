@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-17T13:16:58+00:00",
+ "diperbarui": "2026-12-17T13:19:54+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 12,
+   "menit": 15,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 14,
+   "menit": 17,
    "file": "02 Media Sosial/Hijaiya/motion/engine-pengajar/episode/qof-kaf/cek/lembar.jpg"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 599,
+   "menit": 602,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 593,
+   "menit": 596,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 8820,
+   "menit": 8823,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 375,
+   "menit": 378,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 597,
+   "menit": 600,
    "file": "01 Website/santrigo-seo/thumbnails/berita-lubangsa-annuqayah-kaf-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 9,
+   "menit": 11,
    "file": "02 Media Sosial/Hijaiya/motion/engine-pengajar/HANDOFF.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 35774,
+   "menit": 35777,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 35928,
+   "menit": 35931,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "kerja",
-   "menit": 26,
+   "menit": 29,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
