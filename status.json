@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-16T13:51:02+00:00",
+ "diperbarui": "2026-12-17T01:05:07+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 164,
+   "menit": 838,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 57,
-   "file": "06 Video/Clippers/proyek/santrigo-indra-pesantren-relevan/.kerja/props.json"
+   "menit": 0,
+   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 653,
+   "menit": 1327,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "istirahat",
-   "menit": 648,
-   "file": "01 Website/santrigo-seo/log-berita.md"
+   "status": "kerja",
+   "menit": 0,
+   "file": "01 Website/santrigo-seo/drafts/cara-membuat-branding-usaha.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 7414,
+   "menit": 8088,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 3419,
+   "menit": 4093,
    "file": "01 Website/santrigo-app/src/components/SantriCareerKit.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 164,
+   "menit": 838,
    "file": "02 Media Sosial/Santrigo/Visual IG Santrigo/hasil/bahtsul-masail-analytical-thinking/sumber.md"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 163,
+   "menit": 838,
    "file": "02 Media Sosial/Santrigo/Draft Konten/2026-12-16-santrigo-ajie-komunitas-pesantren.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 34368,
+   "menit": 35042,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 34522,
+   "menit": 35196,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 20575,
+   "menit": 21249,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
