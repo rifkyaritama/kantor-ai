@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-17T12:46:49+00:00",
+ "diperbarui": "2026-12-17T13:01:53+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,58 +8,58 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 5,
+   "menit": 2,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 23,
-   "file": "00 SOP Antigravity/15-orkestrator-konten-santrigo.md"
+   "menit": 3,
+   "file": "06 Video/Clippers/proyek/santrigo-indra-kitab-terbaik/hasil/santrigo-indra-kitab-terbaik-v1.mp4"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 569,
+   "menit": 584,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 563,
+   "menit": 578,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 8790,
+   "menit": 8805,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 345,
+   "menit": 360,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 567,
+   "menit": 582,
    "file": "01 Website/santrigo-seo/thumbnails/berita-lubangsa-annuqayah-kaf-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 0,
-   "file": "02 Media Sosial/Santrigo/Siap Upload/santrigo-indra-pesantren-relevan/caption-tiktok.txt"
+   "menit": -1,
+   "file": "02 Media Sosial/Hijaiya/motion/engine-pengajar/episode/qof-kaf/build/vo_env.json"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 35744,
+   "menit": 35759,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 35898,
+   "menit": 35913,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "kerja",
-   "menit": 1,
-   "file": "03 Bisnis & Strategi/Invoice/INV-2026-001-Salam-Setara.html"
+   "menit": 11,
+   "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
  "todo": {
