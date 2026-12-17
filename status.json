@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-17T07:28:31+00:00",
+ "diperbarui": "2026-12-17T07:43:35+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 245,
+   "menit": 260,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 245,
+   "menit": 260,
    "file": "00 SOP Antigravity/rutin.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 251,
+   "menit": 266,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 245,
+   "menit": 260,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 8471,
+   "menit": 8486,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "kerja",
-   "menit": 27,
+   "menit": 42,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 249,
+   "menit": 264,
    "file": "01 Website/santrigo-seo/thumbnails/berita-lubangsa-annuqayah-kaf-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 1221,
+   "menit": 1236,
    "file": "02 Media Sosial/Santrigo/Draft Konten/2026-12-16-santrigo-ajie-komunitas-pesantren.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 35425,
+   "menit": 35440,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 35579,
+   "menit": 35595,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 21632,
+   "menit": 21647,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
