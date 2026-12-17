@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-17T12:16:41+00:00",
+ "diperbarui": "2026-12-17T12:31:45+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,58 +8,58 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 1,
+   "menit": 5,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 15,
-   "file": "06 Video/Clippers/proyek/santrigo-indra-kitab-terbaik/hasil/santrigo-indra-kitab-terbaik-v1.mp4"
+   "menit": 8,
+   "file": "00 SOP Antigravity/15-orkestrator-konten-santrigo.md"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 539,
+   "menit": 554,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 533,
+   "menit": 548,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 8759,
+   "menit": 8775,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 315,
+   "menit": 330,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 537,
+   "menit": 552,
    "file": "01 Website/santrigo-seo/thumbnails/berita-lubangsa-annuqayah-kaf-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 1,
-   "file": "02 Media Sosial/Hijaiya/motion/hijaiya-pengajar-test/stills/sheet-video.jpg"
+   "menit": 0,
+   "file": "02 Media Sosial/Hijaiya/motion/hijaiya-pengajar-test/stills/crop.jpg"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 35714,
+   "menit": 35729,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 35868,
+   "menit": 35883,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
-   "status": "istirahat",
-   "menit": 21920,
-   "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
+   "status": "kerja",
+   "menit": 11,
+   "file": "03 Bisnis & Strategi/Invoice/INV-2026-001-Salam-Setara.html"
   }
  },
  "todo": {
