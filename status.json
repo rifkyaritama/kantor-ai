@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-17T01:05:07+00:00",
+ "diperbarui": "2026-12-17T03:23:25+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "istirahat",
-   "menit": 838,
+   "status": "kerja",
+   "menit": 4,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
    "menit": 0,
-   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
+   "file": "00 SOP Antigravity/rutin.log"
   },
   "seno": {
-   "status": "istirahat",
-   "menit": 1327,
+   "status": "kerja",
+   "menit": 6,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "kerja",
    "menit": 0,
-   "file": "01 Website/santrigo-seo/drafts/cara-membuat-branding-usaha.md"
+   "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 8088,
+   "menit": 8226,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 4093,
+   "menit": 4231,
    "file": "01 Website/santrigo-app/src/components/SantriCareerKit.tsx"
   },
   "nadia": {
-   "status": "istirahat",
-   "menit": 838,
-   "file": "02 Media Sosial/Santrigo/Visual IG Santrigo/hasil/bahtsul-masail-analytical-thinking/sumber.md"
+   "status": "kerja",
+   "menit": 4,
+   "file": "01 Website/santrigo-seo/thumbnails/berita-lubangsa-annuqayah-kaf-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 838,
+   "menit": 976,
    "file": "02 Media Sosial/Santrigo/Draft Konten/2026-12-16-santrigo-ajie-komunitas-pesantren.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 35042,
+   "menit": 35180,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 35196,
+   "menit": 35334,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 21249,
+   "menit": 21387,
    "file": "03 Bisnis & Strategi/Santri Career Kit/SANTRI CAREER KIT v2 - Panduan Karier Alumni Pesantren.pdf"
   }
  },
