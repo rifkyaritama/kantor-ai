@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-18T03:10:57+00:00",
+ "diperbarui": "2026-12-18T06:42:42+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 78,
+   "menit": 290,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 78,
-   "file": "00 SOP Antigravity/rutin.log"
+   "menit": 168,
+   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 1433,
+   "menit": 1645,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "istirahat",
-   "menit": 139,
-   "file": "01 Website/santrigo-seo/drafts/tag-atb-3.json"
+   "status": "kerja",
+   "menit": 0,
+   "file": "01 Website/santrigo-seo/drafts/featured-221.json"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 9654,
+   "menit": 9866,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 1209,
+   "menit": 1421,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
-   "status": "istirahat",
-   "menit": 78,
-   "file": "01 Website/santrigo-seo/thumbnails/anak-tidak-betah-di-pondok/foto/sumber.json"
+   "status": "kerja",
+   "menit": 3,
+   "file": "01 Website/santrigo-seo/thumbnails/berita-as-syifa-juara-akuntansi-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 843,
+   "menit": 1054,
    "file": "02 Media Sosial/Hijaiya/motion/engine-pengajar/HANDOFF.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 36608,
+   "menit": 36820,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 36762,
+   "menit": 36974,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 860,
+   "menit": 1072,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
