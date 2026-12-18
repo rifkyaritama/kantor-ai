@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-18T16:17:10+00:00",
+ "diperbarui": "2026-12-18T16:32:19+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 68,
+   "menit": 83,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 21,
+   "menit": 36,
    "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 573,
+   "menit": 589,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 572,
+   "menit": 588,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 10440,
+   "menit": 10455,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 1995,
+   "menit": 2011,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 578,
+   "menit": 593,
    "file": "01 Website/santrigo-seo/thumbnails/berita-as-syifa-juara-akuntansi-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 192,
+   "menit": 207,
    "file": "02 Media Sosial/Santrigo/Content Plan/2026-12-18-plan-21-27des.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 37394,
+   "menit": 37409,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 37548,
+   "menit": 37563,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 1647,
+   "menit": 1662,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
