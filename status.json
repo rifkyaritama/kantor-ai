@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-18T08:44:10+00:00",
+ "diperbarui": "2026-12-18T10:18:02+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "kerja",
-   "menit": 25,
+   "status": "istirahat",
+   "menit": 119,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "istirahat",
-   "menit": 119,
-   "file": "00 SOP Antigravity/rutin.log"
+   "status": "kerja",
+   "menit": 20,
+   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 120,
+   "menit": 214,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 119,
+   "menit": 213,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 9987,
+   "menit": 10081,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 1543,
+   "menit": 1636,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 125,
+   "menit": 219,
    "file": "01 Website/santrigo-seo/thumbnails/berita-as-syifa-juara-akuntansi-2026/thumbnail.jpg"
   },
   "putri": {
-   "status": "kerja",
-   "menit": 26,
+   "status": "istirahat",
+   "menit": 120,
    "file": "02 Media Sosial/Hijaiya/Batch/Reels-Bulk-2026-12-18.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 36941,
+   "menit": 37035,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 37095,
+   "menit": 37189,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 1194,
+   "menit": 1287,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
