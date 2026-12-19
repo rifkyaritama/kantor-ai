@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-19T13:44:52+00:00",
+ "diperbarui": "2026-12-19T13:59:58+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 511,
+   "menit": 526,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 50,
-   "file": "00 SOP Antigravity/rutin.log"
+   "menit": 1,
+   "file": "00 SOP Antigravity/15-orkestrator-konten-santrigo.md"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 511,
+   "menit": 527,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 511,
+   "menit": 527,
    "file": "01 Website/santrigo-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 11728,
+   "menit": 11743,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 3283,
+   "menit": 3298,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 633,
+   "menit": 648,
    "file": "01 Website/santrigo-seo/thumbnails/kelebihan-dan-kekurangan-diri-saat-interview/thumbnail.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 51,
-   "file": "02 Media Sosial/Hijaiya/Batch/2026-12-20.md"
+   "menit": 0,
+   "file": "02 Media Sosial/Santrigo/Siap Upload/santrigo-ajie-storytelling-pesantren/video.mp4"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 38682,
+   "menit": 38697,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 38836,
+   "menit": 38851,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 2934,
+   "menit": 2949,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
