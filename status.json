@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-20T11:53:03+00:00",
+ "diperbarui": "2026-12-20T16:06:27+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 127,
+   "menit": 380,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 127,
-   "file": "00 SOP Antigravity/rutin.log"
+   "menit": 63,
+   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 1840,
+   "menit": 2093,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 1109,
+   "menit": 1363,
    "file": "01 Website/santrigo-seo/drafts/res-197.json"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 13056,
+   "menit": 13309,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 4611,
+   "menit": 4865,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 150,
+   "menit": 403,
    "file": "02 Media Sosial/Santrigo/Visual IG Santrigo/hasil/tiga-alumni-pesantren-jalur-profesional/sumber.md"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 87,
+   "menit": 340,
    "file": "02 Media Sosial/Hijaiya/README.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 40010,
+   "menit": 40263,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 40164,
+   "menit": 40417,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 1174,
+   "menit": 1427,
    "file": "03 Bisnis & Strategi/Deck Mentoring SBB - Zahra/Think Beyond the Box - Zahra.pdf"
   }
  },
