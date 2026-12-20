@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-20T00:43:51+00:00",
+ "diperbarui": "2026-12-20T00:58:51+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 269,
+   "menit": 284,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 73,
+   "menit": 88,
    "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 1170,
+   "menit": 1185,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 440,
+   "menit": 455,
    "file": "01 Website/santrigo-seo/drafts/res-197.json"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 12387,
+   "menit": 12402,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 3942,
+   "menit": 3957,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 444,
+   "menit": 459,
    "file": "01 Website/santrigo-seo/thumbnails/cara-membuat-nib/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 631,
+   "menit": 646,
    "file": "02 Media Sosial/Santrigo/Siap Upload/santrigo-ajie-storytelling-pesantren/terjadwal.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 39341,
+   "menit": 39356,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 39495,
+   "menit": 39510,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 505,
+   "menit": 520,
    "file": "03 Bisnis & Strategi/Deck Mentoring SBB - Zahra/Think Beyond the Box - Zahra.pdf"
   }
  },
