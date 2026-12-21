@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-21T18:09:01+00:00",
+ "diperbarui": "2026-12-21T18:24:09+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -13,52 +13,52 @@
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 73,
+   "menit": 88,
    "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "kerja",
-   "menit": 5,
+   "menit": 9,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "kerja",
-   "menit": 4,
+   "menit": 20,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 14872,
+   "menit": 14887,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 6427,
+   "menit": 6442,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 890,
+   "menit": 906,
    "file": "01 Website/santrigo-seo/thumbnails/berita-al-junaidiyah-sefesba-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 436,
+   "menit": 451,
    "file": "02 Media Sosial/Santrigo/Content Plan/2026-12-12-plan-14-20des.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 41826,
+   "menit": 41841,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 41980,
+   "menit": 41995,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 543,
+   "menit": 558,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
