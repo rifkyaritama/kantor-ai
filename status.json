@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-21T16:11:03+00:00",
+ "diperbarui": "2026-12-21T16:26:09+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 762,
+   "menit": 777,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 322,
+   "menit": 337,
    "file": "00 SOP Antigravity/15-orkestrator-konten-santrigo.md"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 3538,
+   "menit": 3553,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 771,
+   "menit": 786,
    "file": "01 Website/santrigo-seo/drafts/berita-al-junaidiyah-sefesba-2026.json"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 14754,
+   "menit": 14769,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 6309,
+   "menit": 6324,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 772,
+   "menit": 788,
    "file": "01 Website/santrigo-seo/thumbnails/berita-al-junaidiyah-sefesba-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 318,
+   "menit": 333,
    "file": "02 Media Sosial/Santrigo/Content Plan/2026-12-12-plan-14-20des.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 41708,
+   "menit": 41723,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 41862,
+   "menit": 41877,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 425,
+   "menit": 440,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
