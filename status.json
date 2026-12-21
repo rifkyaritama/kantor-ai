@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-21T07:04:38+00:00",
+ "diperbarui": "2026-12-21T07:19:46+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 216,
+   "menit": 231,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": -1,
-   "file": "02 Media Sosial/Hijaiya/motion/engine-pengajar/episode/tebal-tipis-ro/tebal-tipis-ro.mp4.3167.part.mp4"
+   "menit": 0,
+   "file": "02 Media Sosial/Hijaiya/motion/engine-pengajar/episode/hamzah-washal/hamzah-washal.mp4.4248.part.mp4"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 2991,
+   "menit": 3006,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 225,
+   "menit": 240,
    "file": "01 Website/santrigo-seo/drafts/berita-al-junaidiyah-sefesba-2026.json"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 14207,
+   "menit": 14223,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 5763,
+   "menit": 5778,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 226,
+   "menit": 241,
    "file": "01 Website/santrigo-seo/thumbnails/berita-al-junaidiyah-sefesba-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "kerja",
    "menit": -1,
-   "file": "02 Media Sosial/Hijaiya/motion/engine-pengajar/episode/tebal-tipis-ro/tebal-tipis-ro.mp4.3167.part.mp4"
+   "file": "02 Media Sosial/Hijaiya/motion/engine-pengajar/episode/hamzah-washal/hamzah-washal.mp4.4248.part.mp4"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 41162,
+   "menit": 41177,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 41316,
+   "menit": 41331,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 2326,
+   "menit": 2341,
    "file": "03 Bisnis & Strategi/Deck Mentoring SBB - Zahra/Think Beyond the Box - Zahra.pdf"
   }
  },
