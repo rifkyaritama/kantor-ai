@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-21T07:34:51+00:00",
+ "diperbarui": "2026-12-21T07:49:55+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 246,
+   "menit": 261,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 3,
+   "menit": 19,
    "file": "02 Media Sosial/Hijaiya/motion/engine-pengajar/episode/tebal-tipis-ro/caption.txt"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 3021,
+   "menit": 3036,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 255,
+   "menit": 270,
    "file": "01 Website/santrigo-seo/drafts/berita-al-junaidiyah-sefesba-2026.json"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 14238,
+   "menit": 14253,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 5793,
+   "menit": 5808,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 256,
+   "menit": 271,
    "file": "01 Website/santrigo-seo/thumbnails/berita-al-junaidiyah-sefesba-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 3,
+   "menit": 19,
    "file": "02 Media Sosial/Hijaiya/motion/engine-pengajar/episode/tebal-tipis-ro/caption.txt"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 41192,
+   "menit": 41207,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 41346,
+   "menit": 41361,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 2356,
+   "menit": 2371,
    "file": "03 Bisnis & Strategi/Deck Mentoring SBB - Zahra/Think Beyond the Box - Zahra.pdf"
   }
  },
