@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-20T16:06:27+00:00",
+ "diperbarui": "2026-12-21T03:18:41+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 380,
+   "menit": 1053,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "istirahat",
-   "menit": 63,
+   "status": "kerja",
+   "menit": 4,
    "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 2093,
+   "menit": 2765,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "istirahat",
-   "menit": 1363,
-   "file": "01 Website/santrigo-seo/drafts/res-197.json"
+   "status": "kerja",
+   "menit": 0,
+   "file": "01 Website/santrigo-seo/drafts/berita-al-junaidiyah-sefesba-2026.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 13309,
+   "menit": 13981,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 4865,
+   "menit": 5537,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
-   "status": "istirahat",
-   "menit": 403,
-   "file": "02 Media Sosial/Santrigo/Visual IG Santrigo/hasil/tiga-alumni-pesantren-jalur-profesional/sumber.md"
+   "status": "kerja",
+   "menit": 0,
+   "file": "01 Website/santrigo-seo/thumbnails/berita-al-junaidiyah-sefesba-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 340,
+   "menit": 1012,
    "file": "02 Media Sosial/Hijaiya/README.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 40263,
+   "menit": 40936,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 40417,
+   "menit": 41090,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 1427,
+   "menit": 2100,
    "file": "03 Bisnis & Strategi/Deck Mentoring SBB - Zahra/Think Beyond the Box - Zahra.pdf"
   }
  },
