@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-22T18:26:05+00:00",
+ "diperbarui": "2026-12-22T18:57:06+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 104,
+   "menit": 135,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 91,
+   "menit": 122,
    "file": "00 SOP Antigravity/15-orkestrator-konten-santrigo.md"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 915,
+   "menit": 946,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 912,
+   "menit": 943,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 16329,
+   "menit": 16360,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 7884,
+   "menit": 7915,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 106,
+   "menit": 138,
    "file": "05 Apps/studio-desain/desain/tiga-alumni-pesantren-jalur-profesional/ekspor/santrigo-carousel-tiga-alumni-pesantren-jalur-profesional.pptx"
   },
   "putri": {
-   "status": "kerja",
-   "menit": 50,
+   "status": "istirahat",
+   "menit": 81,
    "file": "02 Media Sosial/Santrigo/ANTRIAN-HARIAN.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 43283,
+   "menit": 43314,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 43437,
+   "menit": 43468,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 2000,
+   "menit": 2031,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
