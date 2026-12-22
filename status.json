@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-22T09:06:00+00:00",
+ "diperbarui": "2026-12-22T09:21:04+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 152,
+   "menit": 167,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 351,
+   "menit": 366,
    "file": "06 Video/Clippers/proyek/santrigo-ajie-baitul-hikmah/.kerja/props.json"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 354,
+   "menit": 370,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 352,
+   "menit": 367,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 15769,
+   "menit": 15784,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 7324,
+   "menit": 7339,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 302,
+   "menit": 317,
    "file": "02 Media Sosial/Santrigo/Visual IG Santrigo/hasil/tiga-alumni-pesantren-jalur-profesional/sumber.md"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 302,
+   "menit": 317,
    "file": "02 Media Sosial/Santrigo/Draft Konten/2026-12-20-tiga-alumni-pesantren-jalur-profesional.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 42723,
+   "menit": 42738,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 42877,
+   "menit": 42892,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 1440,
+   "menit": 1455,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
