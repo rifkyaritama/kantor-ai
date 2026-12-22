@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-22T09:36:08+00:00",
+ "diperbarui": "2026-12-22T09:51:12+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 182,
+   "menit": 197,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "istirahat",
-   "menit": 381,
-   "file": "06 Video/Clippers/proyek/santrigo-ajie-baitul-hikmah/.kerja/props.json"
+   "status": "kerja",
+   "menit": 10,
+   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 385,
+   "menit": 400,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 382,
+   "menit": 397,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 15799,
+   "menit": 15814,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 7354,
+   "menit": 7370,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
-   "status": "istirahat",
-   "menit": 332,
-   "file": "02 Media Sosial/Santrigo/Visual IG Santrigo/hasil/tiga-alumni-pesantren-jalur-profesional/sumber.md"
+   "status": "kerja",
+   "menit": 9,
+   "file": "05 Apps/studio-desain/desain/tiga-alumni-pesantren-jalur-profesional/ekspor/santrigo-carousel-tiga-alumni-pesantren-jalur-profesional.pptx"
   },
   "putri": {
-   "status": "istirahat",
-   "menit": 332,
-   "file": "02 Media Sosial/Santrigo/Draft Konten/2026-12-20-tiga-alumni-pesantren-jalur-profesional.md"
+   "status": "kerja",
+   "menit": 8,
+   "file": "02 Media Sosial/Hijaiya/Batch/2026-12-29.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 42753,
+   "menit": 42768,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 42907,
+   "menit": 42922,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 1470,
+   "menit": 1485,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
