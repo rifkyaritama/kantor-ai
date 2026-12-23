@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-23T09:28:28+00:00",
+ "diperbarui": "2026-12-23T09:43:32+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 0,
+   "menit": 5,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "istirahat",
-   "menit": 285,
-   "file": "06 Video/Clippers/proyek/santrigo-ajie-baitul-hikmah/hasil/santrigo-ajie-baitul-hikmah-v1.mp4"
+   "status": "kerja",
+   "menit": 2,
+   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 362,
+   "menit": 377,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 362,
+   "menit": 377,
    "file": "01 Website/santrigo-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 17231,
+   "menit": 17246,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 8787,
+   "menit": 8802,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 362,
+   "menit": 378,
    "file": "01 Website/santrigo-seo/thumbnails/kuliah-di-al-azhar-mesir/thumbnail.jpg"
   },
   "putri": {
-   "status": "istirahat",
-   "menit": 169,
-   "file": "02 Media Sosial/Santrigo/Siap Upload/santrigo-indra-pesantren-relevan/terjadwal.md"
+   "status": "kerja",
+   "menit": 0,
+   "file": "02 Media Sosial/Hijaiya/Batch/2026-12-30.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 44185,
+   "menit": 44200,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 44339,
+   "menit": 44354,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 2902,
+   "menit": 2917,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
