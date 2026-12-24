@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-24T09:20:04+00:00",
+ "diperbarui": "2026-12-24T14:46:10+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "kerja",
-   "menit": 50,
+   "status": "istirahat",
+   "menit": 226,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "kerja",
-   "menit": 50,
-   "file": "00 SOP Antigravity/rutin.log"
+   "status": "istirahat",
+   "menit": 121,
+   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
-   "status": "kerja",
-   "menit": 50,
+   "status": "istirahat",
+   "menit": 376,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "kerja",
-   "menit": 50,
-   "file": "01 Website/santrigo-seo/log-automasi.md"
+   "status": "istirahat",
+   "menit": 226,
+   "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 18663,
+   "menit": 18989,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 10218,
+   "menit": 10545,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 160,
+   "menit": 486,
    "file": "01 Website/santrigo-seo/thumbnails/ciri-lowongan-kerja-palsu/attach-media.json"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 1416,
+   "menit": 1742,
    "file": "02 Media Sosial/Hijaiya/README.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 45617,
+   "menit": 45943,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 45771,
+   "menit": 46097,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 4334,
+   "menit": 4660,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
