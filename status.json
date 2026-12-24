@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-24T05:18:37+00:00",
+ "diperbarui": "2026-12-24T09:20:04+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "istirahat",
-   "menit": 973,
+   "status": "kerja",
+   "menit": 50,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 41,
-   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
+   "menit": 50,
+   "file": "00 SOP Antigravity/rutin.log"
   },
   "seno": {
-   "status": "istirahat",
-   "menit": 1552,
+   "status": "kerja",
+   "menit": 50,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "kerja",
-   "menit": 3,
-   "file": "01 Website/santrigo-seo/drafts/berita-gadingmangu-ecopesantren-2026.md"
+   "menit": 50,
+   "file": "01 Website/santrigo-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 18421,
+   "menit": 18663,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 9977,
+   "menit": 10218,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
-   "status": "kerja",
-   "menit": 4,
-   "file": "01 Website/santrigo-seo/thumbnails/berita-gadingmangu-ecopesantren-2026/thumbnail.jpg"
+   "status": "istirahat",
+   "menit": 160,
+   "file": "01 Website/santrigo-seo/thumbnails/ciri-lowongan-kerja-palsu/attach-media.json"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 1174,
+   "menit": 1416,
    "file": "02 Media Sosial/Hijaiya/README.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 45376,
+   "menit": 45617,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 45530,
+   "menit": 45771,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 4092,
+   "menit": 4334,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
