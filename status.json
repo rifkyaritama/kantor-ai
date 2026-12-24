@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-23T18:33:32+00:00",
+ "diperbarui": "2026-12-24T03:36:19+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 328,
+   "menit": 871,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "istirahat",
-   "menit": 174,
+   "status": "kerja",
+   "menit": 47,
    "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 907,
+   "menit": 1450,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "istirahat",
-   "menit": 907,
-   "file": "01 Website/santrigo-seo/log-automasi.md"
+   "status": "kerja",
+   "menit": 0,
+   "file": "01 Website/santrigo-seo/drafts/ciri-lowongan-kerja-palsu.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 17776,
+   "menit": 18319,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 9332,
+   "menit": 9875,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
-   "status": "istirahat",
-   "menit": 908,
-   "file": "01 Website/santrigo-seo/thumbnails/kuliah-di-al-azhar-mesir/thumbnail.jpg"
+   "status": "kerja",
+   "menit": 0,
+   "file": "01 Website/santrigo-seo/thumbnails/ciri-lowongan-kerja-palsu/tag3.json"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 529,
+   "menit": 1072,
    "file": "02 Media Sosial/Hijaiya/README.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 44730,
+   "menit": 45273,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 44884,
+   "menit": 45427,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 3447,
+   "menit": 3990,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
