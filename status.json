@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-24T03:36:19+00:00",
+ "diperbarui": "2026-12-24T05:18:37+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 871,
+   "menit": 973,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 47,
+   "menit": 41,
    "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 1450,
+   "menit": 1552,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "kerja",
-   "menit": 0,
-   "file": "01 Website/santrigo-seo/drafts/ciri-lowongan-kerja-palsu.md"
+   "menit": 3,
+   "file": "01 Website/santrigo-seo/drafts/berita-gadingmangu-ecopesantren-2026.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 18319,
+   "menit": 18421,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 9875,
+   "menit": 9977,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "kerja",
-   "menit": 0,
-   "file": "01 Website/santrigo-seo/thumbnails/ciri-lowongan-kerja-palsu/tag3.json"
+   "menit": 4,
+   "file": "01 Website/santrigo-seo/thumbnails/berita-gadingmangu-ecopesantren-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 1072,
+   "menit": 1174,
    "file": "02 Media Sosial/Hijaiya/README.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 45273,
+   "menit": 45376,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 45427,
+   "menit": 45530,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 3990,
+   "menit": 4092,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
