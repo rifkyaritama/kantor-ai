@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-25T12:12:06+00:00",
+ "diperbarui": "2026-12-25T12:27:10+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "istirahat",
-   "menit": 1512,
+   "status": "kerja",
+   "menit": 1,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": -1,
-   "file": "00 SOP Antigravity/.gerbang/2026-12-25-01.lewat"
+   "menit": 1,
+   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
-   "status": "istirahat",
-   "menit": 1662,
+   "status": "kerja",
+   "menit": 9,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "istirahat",
-   "menit": 1512,
-   "file": "01 Website/santrigo-seo/log-berita.md"
+   "status": "kerja",
+   "menit": 9,
+   "file": "01 Website/santrigo-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 20275,
+   "menit": 20290,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 11830,
+   "menit": 11846,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
-   "status": "istirahat",
-   "menit": 1772,
-   "file": "01 Website/santrigo-seo/thumbnails/ciri-lowongan-kerja-palsu/attach-media.json"
+   "status": "kerja",
+   "menit": 9,
+   "file": "01 Website/santrigo-seo/thumbnails/cara-jualan-online-untuk-pemula/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 1211,
+   "menit": 1226,
    "file": "02 Media Sosial/Hijaiya/Batch/2026-12-31.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 47229,
+   "menit": 47244,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 47383,
+   "menit": 47398,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 5946,
+   "menit": 5961,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
