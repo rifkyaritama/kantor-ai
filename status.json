@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-25T19:27:43+00:00",
+ "diperbarui": "2026-12-25T19:42:47+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 369,
+   "menit": 384,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 156,
+   "menit": 171,
    "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 369,
+   "menit": 384,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 369,
+   "menit": 384,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 20711,
+   "menit": 20726,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 12266,
+   "menit": 12281,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 430,
+   "menit": 445,
    "file": "01 Website/santrigo-seo/thumbnails/cara-jualan-online-untuk-pemula/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 385,
+   "menit": 400,
    "file": "02 Media Sosial/Santrigo/Content Plan/2026-12-25-plan-28des-3jan.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 47665,
+   "menit": 47680,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 47819,
+   "menit": 47834,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 6382,
+   "menit": 6397,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
