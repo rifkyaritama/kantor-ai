@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-25T13:14:30+00:00",
+ "diperbarui": "2026-12-25T14:20:20+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "kerja",
-   "menit": 12,
+   "status": "istirahat",
+   "menit": 62,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "kerja",
-   "menit": 12,
+   "status": "istirahat",
+   "menit": 62,
    "file": "00 SOP Antigravity/rutin.log"
   },
   "seno": {
-   "status": "kerja",
-   "menit": 56,
-   "file": "01 Website/santrigo-seo/antrean-artikel.md"
+   "status": "istirahat",
+   "menit": 62,
+   "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "kerja",
-   "menit": 56,
-   "file": "01 Website/santrigo-seo/log-automasi.md"
+   "status": "istirahat",
+   "menit": 62,
+   "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 20337,
+   "menit": 20403,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 11893,
+   "menit": 11959,
    "file": "01 Website/santrigo-app/src/components/Header.tsx"
   },
   "nadia": {
-   "status": "kerja",
-   "menit": 57,
+   "status": "istirahat",
+   "menit": 123,
    "file": "01 Website/santrigo-seo/thumbnails/cara-jualan-online-untuk-pemula/thumbnail.jpg"
   },
   "putri": {
-   "status": "kerja",
-   "menit": 12,
+   "status": "istirahat",
+   "menit": 78,
    "file": "02 Media Sosial/Santrigo/Content Plan/2026-12-25-plan-28des-3jan.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 47291,
+   "menit": 47357,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 47445,
+   "menit": 47511,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 6008,
+   "menit": 6074,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
