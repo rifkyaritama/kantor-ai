@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-26T15:49:44+00:00",
+ "diperbarui": "2026-12-26T16:04:47+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 5,
+   "menit": 2,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 23,
+   "menit": 38,
    "file": "01 Website/santrigo-app/GEMINI.md"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 80,
+   "menit": 95,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "kerja",
-   "menit": 38,
+   "menit": 53,
    "file": "01 Website/santrigo-seo/drafts/featured-255.json"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 21933,
+   "menit": 21948,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "kerja",
-   "menit": 39,
+   "menit": 54,
    "file": "01 Website/santrigo-app/server/auth.ts"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 832,
+   "menit": 847,
    "file": "01 Website/santrigo-seo/thumbnails/kitab-kuning-adalah-pengertian-dan-daftar-kitab/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 94,
+   "menit": 109,
    "file": "02 Media Sosial/Hijaiya/README.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 48887,
+   "menit": 48902,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 49041,
+   "menit": 49056,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 7604,
+   "menit": 7619,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
