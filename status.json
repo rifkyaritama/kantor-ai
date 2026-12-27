@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-27T12:19:52+00:00",
+ "diperbarui": "2026-12-27T15:17:58+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "istirahat",
-   "menit": 363,
+   "status": "kerja",
+   "menit": 2,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "istirahat",
-   "menit": 147,
+   "status": "kerja",
+   "menit": 8,
    "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 678,
+   "menit": 856,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 678,
+   "menit": 856,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 23163,
+   "menit": 23341,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
-   "status": "istirahat",
-   "menit": 363,
+   "status": "kerja",
+   "menit": 2,
    "file": "01 Website/santrigo-app/src/pages/WhatWeDoPage.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 707,
+   "menit": 885,
    "file": "01 Website/santrigo-seo/thumbnails/berita-mbs-zamzam-osm-2026/thumbnail.jpg"
   },
   "putri": {
-   "status": "kerja",
-   "menit": 58,
+   "status": "istirahat",
+   "menit": 236,
    "file": "02 Media Sosial/Hijaiya/Batch/2027-01-03.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 50117,
+   "menit": 50295,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 50271,
+   "menit": 50449,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 8834,
+   "menit": 9012,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
