@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-27T18:08:30+00:00",
+ "diperbarui": "2026-12-27T18:23:34+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 0,
+   "menit": 2,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 1,
-   "file": "06 Video/Motion Santrigo/_preview-gaya-papan-tulis/preview-papan-tulis-berita-vo-v1.mp4"
+   "menit": 2,
+   "file": "00 SOP Antigravity/15-orkestrator-konten-santrigo.md"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 1027,
+   "menit": 1042,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 1027,
+   "menit": 1042,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 23511,
+   "menit": 23526,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "kerja",
-   "menit": 12,
+   "menit": 27,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "kerja",
-   "menit": 0,
-   "file": "05 Apps/studio-desain/desain/tiga-alumni-versi-claude/studio.json"
+   "menit": 3,
+   "file": "05 Apps/studio-desain/desain/tiga-alumni-versi-claude/ekspor/tiga-alumni-versi-claude.pptx"
   },
   "putri": {
-   "status": "istirahat",
-   "menit": 78,
-   "file": "02 Media Sosial/Santrigo/ANTRIAN-HARIAN.md"
+   "status": "kerja",
+   "menit": 0,
+   "file": "02 Media Sosial/Santrigo/Siap Upload/santri-aceh-juara-fahmil-quran/cover.png"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 50465,
+   "menit": 50480,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 50619,
+   "menit": 50635,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 9182,
+   "menit": 9197,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
