@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-27T18:23:34+00:00",
+ "diperbarui": "2026-12-27T18:38:37+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 2,
+   "menit": 1,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 2,
-   "file": "00 SOP Antigravity/15-orkestrator-konten-santrigo.md"
+   "menit": 0,
+   "file": "06 Video/Motion Santrigo/tes-agy/preview/contact-sheet.jpg"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 1042,
+   "menit": 1057,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 1042,
+   "menit": 1057,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 23526,
+   "menit": 23541,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "kerja",
-   "menit": 27,
+   "menit": 42,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "kerja",
-   "menit": 3,
-   "file": "05 Apps/studio-desain/desain/tiga-alumni-versi-claude/ekspor/tiga-alumni-versi-claude.pptx"
+   "menit": 0,
+   "file": "05 Apps/studio-desain/desain/latihan-elidawati/sumber.md"
   },
   "putri": {
    "status": "kerja",
-   "menit": 0,
-   "file": "02 Media Sosial/Santrigo/Siap Upload/santri-aceh-juara-fahmil-quran/cover.png"
+   "menit": 1,
+   "file": "02 Media Sosial/Santrigo/Visual IG Santrigo/brief/2026-12-28-latihan-elidawati.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 50480,
+   "menit": 50496,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 50635,
+   "menit": 50650,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 9197,
+   "menit": 9212,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
