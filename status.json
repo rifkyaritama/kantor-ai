@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-27T16:53:04+00:00",
+ "diperbarui": "2026-12-27T17:08:08+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 5,
+   "menit": 3,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 4,
-   "file": "06 Video/Motion Santrigo/beasiswa-kedokteran-1000-doktor-mahad-aly/hasil/beasiswa-kedokteran-1000-doktor-mahad-aly-v2.mp4"
+   "menit": 3,
+   "file": "00 SOP Antigravity/kabar.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 951,
+   "menit": 966,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 951,
+   "menit": 966,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 23436,
+   "menit": 23451,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "kerja",
-   "menit": 37,
-   "file": "01 Website/santrigo-app/src/components/home/home.css"
+   "menit": 0,
+   "file": "01 Website/santrigo-app/server/seoRender.ts"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 980,
+   "menit": 995,
    "file": "01 Website/santrigo-seo/thumbnails/berita-mbs-zamzam-osm-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 3,
+   "menit": 18,
    "file": "02 Media Sosial/Santrigo/ANTRIAN-HARIAN.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 50390,
+   "menit": 50405,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 50544,
+   "menit": 50559,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 9107,
+   "menit": 9122,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
