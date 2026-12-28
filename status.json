@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-28T11:16:47+00:00",
+ "diperbarui": "2026-12-28T11:31:51+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 23,
+   "menit": 6,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 23,
-   "file": "06 Video/Motion Santrigo/sorogan-feedback-simulasi/hasil/cover.png"
+   "menit": 1,
+   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 497,
+   "menit": 512,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 497,
+   "menit": 512,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 24540,
+   "menit": 24555,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 1040,
+   "menit": 1055,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 470,
+   "menit": 485,
    "file": "05 Apps/studio-desain/desain/latihan-elidawati-opsi-cover/ekspor/semua.jpg"
   },
   "putri": {
-   "status": "istirahat",
-   "menit": 60,
-   "file": "02 Media Sosial/Hijaiya/motion/engine-pengajar/episode/qof-kaf-papan/cover.jpg"
+   "status": "kerja",
+   "menit": 0,
+   "file": "02 Media Sosial/Santrigo/ANTRIAN-HARIAN.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 51494,
+   "menit": 51509,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 51648,
+   "menit": 51663,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 10211,
+   "menit": 10226,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
