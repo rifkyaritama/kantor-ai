@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-27T22:39:14+00:00",
+ "diperbarui": "2026-12-28T03:04:38+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "istirahat",
-   "menit": 242,
+   "status": "kerja",
+   "menit": 4,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "istirahat",
-   "menit": 240,
-   "file": "06 Video/Motion Santrigo/tes-agy/preview/contact-sheet.jpg"
+   "status": "kerja",
+   "menit": 0,
+   "file": "06 Video/Motion Santrigo/lalaran-kurva-lupa-ebbinghaus/hasil/cover.png"
   },
   "seno": {
-   "status": "istirahat",
-   "menit": 1298,
+   "status": "kerja",
+   "menit": 5,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "istirahat",
-   "menit": 1298,
+   "status": "kerja",
+   "menit": 5,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 23782,
+   "menit": 24047,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 282,
+   "menit": 548,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
-   "status": "istirahat",
-   "menit": 232,
-   "file": "05 Apps/studio-desain/desain/latihan-elidawati/ekspor/latihan-elidawati.pptx"
+   "status": "kerja",
+   "menit": 3,
+   "file": "05 Apps/studio-desain/desain/lemari-minimalis-decision-fatigue/ekspor/lemari-minimalis-santri-decision-fatigue.pptx"
   },
   "putri": {
-   "status": "istirahat",
-   "menit": 234,
-   "file": "02 Media Sosial/Santrigo/ANTRIAN-HARIAN.md"
+   "status": "kerja",
+   "menit": 0,
+   "file": "02 Media Sosial/Santrigo/Siap Upload/.preview.json"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 50736,
+   "menit": 51002,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 50890,
+   "menit": 51156,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 9453,
+   "menit": 9718,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
