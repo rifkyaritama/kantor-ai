@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-29T16:11:35+00:00",
+ "diperbarui": "2026-12-29T16:26:39+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 2,
+   "menit": 1,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 2,
+   "menit": 1,
    "file": "00 SOP Antigravity/16-podcast-batch.md"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 308,
+   "menit": 324,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 308,
+   "menit": 324,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 26274,
+   "menit": 26289,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 2775,
+   "menit": 2790,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "kerja",
-   "menit": 13,
-   "file": "05 Apps/studio-desain/desain/lemari-minimalis-decision-fatigue/ekspor/lemari-minimalis-santri-decision-fatigue.pptx"
+   "menit": 2,
+   "file": "05 Apps/studio-desain/desain/habiburrahman-el-shirazy-kang-abik/ekspor/habiburrahman-el-shirazy-kang-abik.pptx"
   },
   "putri": {
    "status": "kerja",
    "menit": 2,
-   "file": "02 Media Sosial/Santrigo/Siap Upload/.sinkron-sheet.json"
+   "file": "02 Media Sosial/Santrigo/Threads/data/threads-santrigo-2026-12-29.csv"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 53228,
+   "menit": 53244,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 53383,
+   "menit": 53398,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 11945,
+   "menit": 11960,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
