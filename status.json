@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-29T17:11:51+00:00",
+ "diperbarui": "2026-12-29T17:26:54+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 3,
+   "menit": 1,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 0,
-   "file": "06 Video/Clippers/proyek/contoh-munajat-lapis/preview/sheet.jpg"
+   "menit": 1,
+   "file": "06 Video/Motion Munajat/motion/ayyub-mengadu/preview/sheet.jpg"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 369,
+   "menit": 384,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 369,
+   "menit": 384,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 26335,
+   "menit": 26350,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 2835,
+   "menit": 2850,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "kerja",
-   "menit": 39,
+   "menit": 54,
    "file": "05 Apps/studio-desain/desain/habiburrahman-el-shirazy-kang-abik/ekspor/habiburrahman-el-shirazy-kang-abik.pptx"
   },
   "putri": {
    "status": "kerja",
-   "menit": 9,
-   "file": "02 Media Sosial/Santrigo/ANTRIAN-HARIAN.md"
+   "menit": 1,
+   "file": "02 Media Sosial/Munajat/KV-QUOTES-OKE.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 53289,
+   "menit": 53304,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 53443,
+   "menit": 53458,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 12006,
+   "menit": 12021,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
