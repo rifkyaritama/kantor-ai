@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-29T15:05:57+00:00",
+ "diperbarui": "2026-12-29T15:21:35+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 2,
-   "file": "STATUS.md"
+   "menit": 4,
+   "file": "ORKESTRA.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 2,
-   "file": "00 SOP Antigravity/15-orkestrator-konten-santrigo.md"
+   "menit": 1,
+   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 243,
+   "menit": 258,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 243,
+   "menit": 258,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 26209,
+   "menit": 26224,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 2709,
+   "menit": 2725,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 433,
+   "menit": 449,
    "file": "05 Apps/studio-desain/desain/habiburrahman-el-shirazy-kang-abik-opsi-cover/ekspor/semua.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 4,
-   "file": "02 Media Sosial/Santrigo/ANTRIAN-HARIAN.md"
+   "menit": 5,
+   "file": "02 Media Sosial/Santrigo/Siap Upload/.sinkron-sheet.json"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 53163,
+   "menit": 53178,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 53317,
+   "menit": 53333,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 11880,
+   "menit": 11895,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
