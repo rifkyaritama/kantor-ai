@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-30T13:46:24+00:00",
+ "diperbarui": "2026-12-30T14:01:29+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 10,
+   "menit": 25,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 67,
+   "menit": 82,
    "file": "06 Video/Clippers/proyek/santrigo-quraish-ikhlas-guru-pesantren/hasil/santrigo-quraish-ikhlas-guru-pesantren-v1.mp4"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 763,
+   "menit": 778,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 763,
+   "menit": 778,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 27569,
+   "menit": 27584,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 4070,
+   "menit": 4085,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 833,
+   "menit": 848,
    "file": "01 Website/santrigo-seo/thumbnails/public-speaking-untuk-kerja/thumbnail.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 10,
+   "menit": 25,
    "file": "02 Media Sosial/Santrigo/Siap Upload/.tahap-sheet.json"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 54523,
+   "menit": 54538,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 54677,
+   "menit": 54692,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 13240,
+   "menit": 13255,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
