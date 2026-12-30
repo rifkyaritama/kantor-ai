@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-30T04:03:39+00:00",
+ "diperbarui": "2026-12-30T04:19:58+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "istirahat",
-   "menit": 100,
+   "status": "kerja",
+   "menit": 10,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 4,
-   "file": "06 Video/Clippers/proyek/santrigo-nadirsyah-bukan-privilege/.kerja/props.json"
+   "menit": 14,
+   "file": "06 Video/Clippers/proyek/santrigo-nadirsyah-bukan-privilege/hasil/santrigo-nadirsyah-bukan-privilege-v1.mp4"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 180,
+   "menit": 196,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 180,
+   "menit": 196,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 26986,
+   "menit": 27003,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 3487,
+   "menit": 3503,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 251,
+   "menit": 267,
    "file": "01 Website/santrigo-seo/thumbnails/public-speaking-untuk-kerja/thumbnail.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 4,
-   "file": "02 Media Sosial/Santrigo/Draft Konten/2026-12-30-santrigo-nadirsyah-bukan-privilege.md"
+   "menit": 11,
+   "file": "02 Media Sosial/Santrigo/Siap Upload/.preview.json"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 53941,
+   "menit": 53957,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 54095,
+   "menit": 54111,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 12657,
+   "menit": 12674,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
