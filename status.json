@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-30T06:58:50+00:00",
+ "diperbarui": "2026-12-30T07:13:55+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "istirahat",
-   "menit": 169,
+   "status": "kerja",
+   "menit": 5,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 12,
-   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
+   "menit": 0,
+   "file": "06 Video/Motion Munajat/motion/ayyub-mengadu/preview/f05.png"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 355,
+   "menit": 370,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 355,
+   "menit": 370,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 27162,
+   "menit": 27177,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 3662,
+   "menit": 3677,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 426,
+   "menit": 441,
    "file": "01 Website/santrigo-seo/thumbnails/public-speaking-untuk-kerja/thumbnail.jpg"
   },
   "putri": {
-   "status": "istirahat",
-   "menit": 83,
-   "file": "02 Media Sosial/Santrigo/Siap Upload/.tahap-sheet.json"
+   "status": "kerja",
+   "menit": 6,
+   "file": "02 Media Sosial/Santrigo/ANTRIAN-HARIAN.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 54116,
+   "menit": 54131,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 54270,
+   "menit": 54285,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 12833,
+   "menit": 12848,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
