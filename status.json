@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-31T17:45:39+00:00",
+ "diperbarui": "2026-12-31T18:00:43+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -13,52 +13,52 @@
   },
   "gemi": {
    "status": "kerja",
-   "menit": 0,
-   "file": "06 Video/Clippers/proyek/munajat-berhenti-stalking/.kerja/props.json"
+   "menit": 1,
+   "file": "00 SOP Antigravity/15-orkestrator-konten-santrigo.md"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 302,
+   "menit": 317,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 788,
+   "menit": 803,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 302,
+   "menit": 317,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 5749,
+   "menit": 5764,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "kerja",
-   "menit": 32,
+   "menit": 48,
    "file": "05 Apps/studio-desain/desain/berita-pesantren-2026-bikin-bangga/sumber.md"
   },
   "putri": {
    "status": "kerja",
    "menit": 1,
-   "file": "02 Media Sosial/Santrigo/Visual IG Santrigo/brief/2026-11-25-elidawati-elzatta-izzah.md"
+   "file": "02 Media Sosial/Santrigo/Visual IG Santrigo/brief/2026-12-31-kompilasi-kabar-bangga-pesantren-2026.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 56203,
+   "menit": 56218,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 56357,
+   "menit": 56372,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 14919,
+   "menit": 14935,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
