@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-31T18:00:43+00:00",
+ "diperbarui": "2026-12-31T18:15:53+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 1,
+   "menit": 2,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 1,
-   "file": "00 SOP Antigravity/15-orkestrator-konten-santrigo.md"
+   "menit": 0,
+   "file": "06 Video/Motion Munajat/quotes/uji-4/hasil/uji-4-v1.mp4"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 317,
+   "menit": 332,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 803,
+   "menit": 818,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 317,
+   "menit": 332,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 5764,
+   "menit": 5779,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
-   "status": "kerja",
-   "menit": 48,
+   "status": "istirahat",
+   "menit": 63,
    "file": "05 Apps/studio-desain/desain/berita-pesantren-2026-bikin-bangga/sumber.md"
   },
   "putri": {
    "status": "kerja",
-   "menit": 1,
-   "file": "02 Media Sosial/Santrigo/Visual IG Santrigo/brief/2026-12-31-kompilasi-kabar-bangga-pesantren-2026.md"
+   "menit": 2,
+   "file": "02 Media Sosial/Santrigo/ANTRIAN-HARIAN.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 56218,
+   "menit": 56233,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 56372,
+   "menit": 56387,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 14935,
+   "menit": 14950,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
