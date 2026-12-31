@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-31T04:18:53+00:00",
+ "diperbarui": "2026-12-31T04:49:16+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "istirahat",
-   "menit": 73,
+   "status": "kerja",
+   "menit": 12,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
    "menit": 0,
-   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
+   "file": "06 Video/Clippers/proyek/santrigo-nadirsyah-perspektif-santri-australia/.kerja/cut6.wav"
   },
   "seno": {
-   "status": "istirahat",
-   "menit": 73,
-   "file": "01 Website/santrigo-seo/antrean-artikel.md"
+   "status": "kerja",
+   "menit": 12,
+   "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "kerja",
-   "menit": 53,
-   "file": "01 Website/rifkyaritama-seo/drafts/kesalahan-pakai-ai-untuk-bisnis.json"
+   "menit": 12,
+   "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 28442,
+   "menit": 28472,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 4942,
+   "menit": 4972,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "kerja",
-   "menit": 53,
-   "file": "01 Website/santrigo-seo/thumbnails/berita-persada-uad-festival-alquran-2026/asli.jpg"
+   "menit": 28,
+   "file": "01 Website/santrigo-seo/thumbnails/berita-persada-uad-festival-alquran-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 0,
-   "file": "02 Media Sosial/Munajat/Siap Upload/.sinkron-sheet.json"
+   "menit": 10,
+   "file": "02 Media Sosial/Santrigo/Siap Upload/.tahap-sheet.json"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 55396,
+   "menit": 55426,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 55550,
+   "menit": 55580,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 14113,
+   "menit": 14143,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
