@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-31T02:56:14+00:00",
+ "diperbarui": "2026-12-31T04:18:53+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,7 +8,7 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 800,
+   "menit": 73,
    "file": "STATUS.md"
   },
   "gemi": {
@@ -18,47 +18,47 @@
   },
   "seno": {
    "status": "istirahat",
-   "menit": 1553,
-   "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
+   "menit": 73,
+   "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "istirahat",
-   "menit": 160,
-   "file": "01 Website/santrigo-seo/drafts/tag-3.json"
+   "status": "kerja",
+   "menit": 53,
+   "file": "01 Website/rifkyaritama-seo/drafts/kesalahan-pakai-ai-untuk-bisnis.json"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 28359,
+   "menit": 28442,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 4859,
+   "menit": 4942,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
-   "status": "istirahat",
-   "menit": 118,
-   "file": "01 Website/santrigo-seo/thumbnails/contoh-caption-jualan/foto/sumber.json"
+   "status": "kerja",
+   "menit": 53,
+   "file": "01 Website/santrigo-seo/thumbnails/berita-persada-uad-festival-alquran-2026/asli.jpg"
   },
   "putri": {
-   "status": "istirahat",
-   "menit": 159,
-   "file": "02 Media Sosial/Munajat/Draft Konten/hati-yang-ramai.md"
+   "status": "kerja",
+   "menit": 0,
+   "file": "02 Media Sosial/Munajat/Siap Upload/.sinkron-sheet.json"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 55313,
+   "menit": 55396,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 55467,
+   "menit": 55550,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 14030,
+   "menit": 14113,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
