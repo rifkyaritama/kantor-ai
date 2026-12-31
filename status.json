@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-31T12:45:46+00:00",
+ "diperbarui": "2026-12-31T13:19:40+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 2,
+   "menit": 36,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 0,
-   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
+   "menit": 3,
+   "file": "06 Video/Clippers/proyek/munajat-berhenti-stalking/.kerja/props.json"
   },
   "seno": {
    "status": "kerja",
-   "menit": 2,
+   "menit": 36,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 488,
+   "menit": 522,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "kerja",
-   "menit": 2,
+   "menit": 36,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 5449,
+   "menit": 5483,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 505,
+   "menit": 539,
    "file": "01 Website/santrigo-seo/thumbnails/berita-persada-uad-festival-alquran-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 49,
-   "file": "02 Media Sosial/Munajat/ANTRIAN-HARIAN.md"
+   "menit": 28,
+   "file": "02 Media Sosial/Munajat/Draft Konten/berhenti-stalking.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 55903,
+   "menit": 55937,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 56057,
+   "menit": 56091,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 14620,
+   "menit": 14653,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
