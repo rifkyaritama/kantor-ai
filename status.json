@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-30T18:42:08+00:00",
+ "diperbarui": "2026-12-31T02:56:14+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 306,
+   "menit": 800,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "istirahat",
-   "menit": 78,
+   "status": "kerja",
+   "menit": 0,
    "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 1058,
+   "menit": 1553,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 1058,
-   "file": "01 Website/rifkyaritama-seo/log-automasi.md"
+   "menit": 160,
+   "file": "01 Website/santrigo-seo/drafts/tag-3.json"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 27865,
+   "menit": 28359,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 4365,
+   "menit": 4859,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 1129,
-   "file": "01 Website/santrigo-seo/thumbnails/public-speaking-untuk-kerja/thumbnail.jpg"
+   "menit": 118,
+   "file": "01 Website/santrigo-seo/thumbnails/contoh-caption-jualan/foto/sumber.json"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 306,
-   "file": "02 Media Sosial/Santrigo/Siap Upload/.tahap-sheet.json"
+   "menit": 159,
+   "file": "02 Media Sosial/Munajat/Draft Konten/hati-yang-ramai.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 54819,
+   "menit": 55313,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 54973,
+   "menit": 55467,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 13536,
+   "menit": 14030,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
