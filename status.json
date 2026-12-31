@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-31T17:15:29+00:00",
+ "diperbarui": "2026-12-31T17:30:33+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "istirahat",
-   "menit": 153,
+   "status": "kerja",
+   "menit": 1,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 0,
-   "file": "06 Video/Clippers/proyek/santrigo-hasan-sahal-kiai-mendidik/.kerja/cut5.wav"
+   "menit": 4,
+   "file": "06 Video/Clippers/proyek/santrigo-hasan-sahal-kiai-mendidik/hasil/santrigo-hasan-sahal-kiai-mendidik-v1.mp4"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 272,
+   "menit": 287,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 758,
+   "menit": 773,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 272,
+   "menit": 287,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 5719,
+   "menit": 5734,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "kerja",
-   "menit": 2,
+   "menit": 17,
    "file": "05 Apps/studio-desain/desain/berita-pesantren-2026-bikin-bangga/sumber.md"
   },
   "putri": {
    "status": "kerja",
-   "menit": 2,
-   "file": "02 Media Sosial/Santrigo/Draft Konten/2026-12-31-kompilasi-kabar-bangga-pesantren-2026.md"
+   "menit": 1,
+   "file": "02 Media Sosial/Santrigo/Siap Upload/.preview.json"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 56172,
+   "menit": 56187,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 56326,
+   "menit": 56341,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 14889,
+   "menit": 14904,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
