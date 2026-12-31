@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-31T05:04:20+00:00",
+ "diperbarui": "2026-12-31T09:34:03+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "kerja",
-   "menit": 0,
+   "status": "istirahat",
+   "menit": 270,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "kerja",
-   "menit": 0,
-   "file": "00 SOP Antigravity/rutin.log"
+   "status": "istirahat",
+   "menit": 88,
+   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
-   "status": "kerja",
-   "menit": 27,
+   "status": "istirahat",
+   "menit": 297,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "kerja",
-   "menit": 27,
+   "status": "istirahat",
+   "menit": 297,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 28487,
+   "menit": 28757,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 4987,
+   "menit": 5257,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
-   "status": "kerja",
-   "menit": 43,
+   "status": "istirahat",
+   "menit": 313,
    "file": "01 Website/santrigo-seo/thumbnails/berita-persada-uad-festival-alquran-2026/thumbnail.jpg"
   },
   "putri": {
-   "status": "kerja",
-   "menit": 0,
-   "file": "02 Media Sosial/Santrigo/Siap Upload/.sinkron-sheet.json"
+   "status": "istirahat",
+   "menit": 151,
+   "file": "02 Media Sosial/Santrigo/ANTRIAN-HARIAN.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 55441,
+   "menit": 55711,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 55595,
+   "menit": 55865,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 14158,
+   "menit": 14428,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
