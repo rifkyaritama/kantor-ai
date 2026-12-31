@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-31T15:06:18+00:00",
+ "diperbarui": "2026-12-31T17:15:29+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "kerja",
-   "menit": 24,
+   "status": "istirahat",
+   "menit": 153,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 7,
-   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
+   "menit": 0,
+   "file": "06 Video/Clippers/proyek/santrigo-hasan-sahal-kiai-mendidik/.kerja/cut5.wav"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 143,
+   "menit": 272,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 629,
+   "menit": 758,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 143,
+   "menit": 272,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 5589,
+   "menit": 5719,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "kerja",
-   "menit": 58,
-   "file": "05 Apps/studio-desain/desain/berita-pesantren-2026-bikin-bangga/ekspor/berita-pesantren-2026-yang-bikin-bangga.pptx"
+   "menit": 2,
+   "file": "05 Apps/studio-desain/desain/berita-pesantren-2026-bikin-bangga/sumber.md"
   },
   "putri": {
    "status": "kerja",
-   "menit": 5,
-   "file": "02 Media Sosial/Munajat/ANTRIAN-HARIAN.md"
+   "menit": 2,
+   "file": "02 Media Sosial/Santrigo/Draft Konten/2026-12-31-kompilasi-kabar-bangga-pesantren-2026.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 56043,
+   "menit": 56172,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 56197,
+   "menit": 56326,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 14760,
+   "menit": 14889,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
