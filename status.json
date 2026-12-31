@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-31T11:15:22+00:00",
+ "diperbarui": "2026-12-31T11:30:26+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 62,
+   "menit": 77,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 59,
-   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
+   "menit": 0,
+   "file": "06 Video/Clippers/proyek/santrigo-nur-rofiah-pondok-putri/.kerja/yt-467.08-484.6.mp4.part"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 398,
+   "menit": 413,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 398,
+   "menit": 413,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 28858,
+   "menit": 28873,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 5358,
+   "menit": 5374,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 414,
+   "menit": 429,
    "file": "01 Website/santrigo-seo/thumbnails/berita-persada-uad-festival-alquran-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 58,
-   "file": "02 Media Sosial/Munajat/Siap Upload/.sinkron-sheet.json"
+   "menit": 14,
+   "file": "02 Media Sosial/Santrigo/Siap Upload/.tahap-sheet.json"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 55812,
+   "menit": 55827,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 55966,
+   "menit": 55981,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 14529,
+   "menit": 14544,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
