@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-31T14:04:52+00:00",
+ "diperbarui": "2026-12-31T15:06:18+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 2,
+   "menit": 24,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 2,
-   "file": "06 Video/Clippers/proyek/munajat-berhenti-stalking/.kerja/props.json"
+   "menit": 7,
+   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 81,
+   "menit": 143,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 568,
+   "menit": 629,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 81,
+   "menit": 143,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 5528,
+   "menit": 5589,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "kerja",
-   "menit": 0,
-   "file": "05 Apps/studio-desain/desain/berita-pesantren-2026-bikin-bangga/studio.json"
+   "menit": 58,
+   "file": "05 Apps/studio-desain/desain/berita-pesantren-2026-bikin-bangga/ekspor/berita-pesantren-2026-yang-bikin-bangga.pptx"
   },
   "putri": {
    "status": "kerja",
-   "menit": 2,
-   "file": "02 Media Sosial/Santrigo/Visual IG Santrigo/brief/2026-12-31-kompilasi-kabar-bangga-pesantren-2026.md"
+   "menit": 5,
+   "file": "02 Media Sosial/Munajat/ANTRIAN-HARIAN.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 55982,
+   "menit": 56043,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 56136,
+   "menit": 56197,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 14699,
+   "menit": 14760,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
