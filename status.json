@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-31T18:15:53+00:00",
+ "diperbarui": "2027-01-01T03:13:00+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 2,
+   "menit": 5,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 0,
-   "file": "06 Video/Motion Munajat/quotes/uji-4/hasil/uji-4-v1.mp4"
+   "menit": 5,
+   "file": "00 SOP Antigravity/kabar.log"
   },
   "seno": {
-   "status": "istirahat",
-   "menit": 332,
-   "file": "01 Website/santrigo-seo/log-indeks.md"
+   "status": "kerja",
+   "menit": 6,
+   "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
-   "status": "istirahat",
-   "menit": 818,
+   "status": "kerja",
+   "menit": 5,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 332,
+   "menit": 869,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 5779,
+   "menit": 6316,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
-   "status": "istirahat",
-   "menit": 63,
-   "file": "05 Apps/studio-desain/desain/berita-pesantren-2026-bikin-bangga/sumber.md"
+   "status": "kerja",
+   "menit": 6,
+   "file": "01 Website/santrigo-seo/thumbnails/berita-tanwirul-afkar-silat-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 2,
-   "file": "02 Media Sosial/Santrigo/ANTRIAN-HARIAN.md"
+   "menit": 0,
+   "file": "02 Media Sosial/Munajat/ANTRIAN-HARIAN.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 56233,
+   "menit": 56770,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 56387,
+   "menit": 56924,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 14950,
+   "menit": 15487,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
