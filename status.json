@@ -1,5 +1,5 @@
 {
- "diperbarui": "2027-01-01T16:24:19+00:00",
+ "diperbarui": "2027-01-01T21:29:01+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "kerja",
-   "menit": 3,
+   "status": "istirahat",
+   "menit": 295,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "kerja",
-   "menit": 1,
-   "file": "06 Video/Clippers/proyek/salset-rene-resolusi-lapis/.kerja/props.json"
+   "status": "istirahat",
+   "menit": 172,
+   "file": "00 SOP Antigravity/.gerbang/gerbang.log"
   },
   "seno": {
-   "status": "kerja",
-   "menit": 52,
+   "status": "istirahat",
+   "menit": 357,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 743,
+   "menit": 1048,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
-   "status": "kerja",
-   "menit": 52,
+   "status": "istirahat",
+   "menit": 357,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 7107,
+   "menit": 7412,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 528,
+   "menit": 833,
    "file": "05 Apps/studio-desain/desain/contoh-cover-tokoh/ekspor/semua.jpg"
   },
   "putri": {
-   "status": "kerja",
-   "menit": 42,
-   "file": "02 Media Sosial/Munajat/Siap Upload/.kalender-sheet.json"
+   "status": "istirahat",
+   "menit": 296,
+   "file": "02 Media Sosial/Santrigo/Siap Upload/.sinkron-sheet.json"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 57561,
+   "menit": 57866,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 57715,
+   "menit": 58020,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 16278,
+   "menit": 16583,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
