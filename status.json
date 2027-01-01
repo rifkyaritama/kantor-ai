@@ -1,5 +1,5 @@
 {
- "diperbarui": "2027-01-01T09:20:22+00:00",
+ "diperbarui": "2027-01-01T09:35:27+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 59,
+   "menit": 3,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 0,
-   "file": "06 Video/Clippers/proyek/santrigo-fuadi-man-jadda-sabar/.kerja/yt-2457.4-2488.8.mp4.part"
+   "menit": 5,
+   "file": "06 Video/Clippers/proyek/santrigo-fuadi-man-jadda-sabar/hasil/santrigo-fuadi-man-jadda-sabar-v1.mp4"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 100,
+   "menit": 115,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 319,
+   "menit": 334,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 100,
+   "menit": 115,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 6683,
+   "menit": 6699,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 104,
+   "menit": 119,
    "file": "05 Apps/studio-desain/desain/contoh-cover-tokoh/ekspor/semua.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 3,
-   "file": "02 Media Sosial/Santrigo/Siap Upload/.tahap-sheet.json"
+   "menit": 4,
+   "file": "02 Media Sosial/Santrigo/Siap Upload/.preview.json"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 57137,
+   "menit": 57152,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 57291,
+   "menit": 57306,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 15854,
+   "menit": 15869,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
