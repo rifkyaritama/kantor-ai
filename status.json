@@ -1,5 +1,5 @@
 {
- "diperbarui": "2027-01-01T12:38:06+00:00",
+ "diperbarui": "2027-01-01T12:53:13+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -13,52 +13,52 @@
   },
   "gemi": {
    "status": "kerja",
-   "menit": 0,
-   "file": "06 Video/Clippers/proyek/munajat-hidayah-dari-allah/.kerja/sudut-1-14.mp4"
+   "menit": 1,
+   "file": "06 Video/Clippers/proyek/salset-rene-tahun-baru-kandidat.md"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 297,
+   "menit": 313,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 517,
+   "menit": 532,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 297,
+   "menit": 313,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 6881,
+   "menit": 6896,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 302,
+   "menit": 317,
    "file": "05 Apps/studio-desain/desain/contoh-cover-tokoh/ekspor/semua.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 0,
-   "file": "02 Media Sosial/Santrigo/Draft Konten/2027-01-14-santrigo-nadirsyah-mengenal-diri.md"
+   "menit": 2,
+   "file": "02 Media Sosial/Santrigo/Siap Upload/.preview.json"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 57335,
+   "menit": 57350,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 57489,
+   "menit": 57504,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 16052,
+   "menit": 16067,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
