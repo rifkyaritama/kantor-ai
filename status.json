@@ -1,5 +1,5 @@
 {
- "diperbarui": "2027-01-01T07:29:37+00:00",
+ "diperbarui": "2027-01-01T07:44:41+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 6,
+   "menit": 3,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 7,
-   "file": "00 SOP Antigravity/16-podcast-batch.md"
+   "menit": 3,
+   "file": "06 Video/Motion Munajat/contoh-vo/0-sekarang-Charon.mp3"
   },
   "seno": {
-   "status": "istirahat",
-   "menit": 262,
-   "file": "01 Website/santrigo-seo/antrean-artikel.md"
+   "status": "kerja",
+   "menit": 4,
+   "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 208,
+   "menit": 223,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
-   "status": "istirahat",
-   "menit": 1126,
+   "status": "kerja",
+   "menit": 4,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 6573,
+   "menit": 6588,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "kerja",
-   "menit": 8,
-   "file": "05 Apps/studio-desain/desain/lemari-minimalis-decision-fatigue/ekspor/lemari-minimalis-santri-decision-fatigue.pptx"
+   "menit": 9,
+   "file": "05 Apps/studio-desain/desain/contoh-cover-tokoh/ekspor/semua.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 7,
-   "file": "02 Media Sosial/Santrigo/Siap Upload/lemari-minimalis-decision-fatigue/jpg/08.jpg"
+   "menit": 8,
+   "file": "02 Media Sosial/Santrigo/Siap Upload/.kalender-sheet.json"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 57027,
+   "menit": 57042,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 57181,
+   "menit": 57196,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 15743,
+   "menit": 15758,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
