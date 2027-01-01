@@ -1,5 +1,5 @@
 {
- "diperbarui": "2027-01-01T15:08:55+00:00",
+ "diperbarui": "2027-01-01T15:24:00+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 26,
+   "menit": 41,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 26,
-   "file": "06 Video/Clippers/proyek/salset-rene-resolusi-gagal/caption.md"
+   "menit": 0,
+   "file": "06 Video/Clippers/proyek/salset-rene-resolusi-lapis/.kerja/muka.json"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 448,
+   "menit": 463,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 667,
+   "menit": 683,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 448,
+   "menit": 463,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 7032,
+   "menit": 7047,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 453,
+   "menit": 468,
    "file": "05 Apps/studio-desain/desain/contoh-cover-tokoh/ekspor/semua.jpg"
   },
   "putri": {
-   "status": "kerja",
-   "menit": 48,
+   "status": "istirahat",
+   "menit": 63,
    "file": "02 Media Sosial/Munajat/Siap Upload/.preview.json"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 57486,
+   "menit": 57501,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 57640,
+   "menit": 57655,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 16203,
+   "menit": 16218,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
