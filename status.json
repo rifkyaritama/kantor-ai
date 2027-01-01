@@ -1,5 +1,5 @@
 {
- "diperbarui": "2027-01-01T03:13:00+00:00",
+ "diperbarui": "2027-01-01T03:49:42+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 5,
+   "menit": 3,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 5,
-   "file": "00 SOP Antigravity/kabar.log"
+   "menit": 0,
+   "file": "06 Video/Clippers/proyek/santrigo-quraish-ikhlas-guru-pesantren/.kerja/yt-730-734.28.mp4.part"
   },
   "seno": {
    "status": "kerja",
-   "menit": 6,
+   "menit": 42,
    "file": "01 Website/santrigo-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "kerja",
-   "menit": 5,
+   "menit": 42,
    "file": "01 Website/santrigo-seo/log-berita.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 869,
+   "menit": 906,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 6316,
+   "menit": 6353,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "kerja",
-   "menit": 6,
+   "menit": 43,
    "file": "01 Website/santrigo-seo/thumbnails/berita-tanwirul-afkar-silat-2026/thumbnail.jpg"
   },
   "putri": {
    "status": "kerja",
-   "menit": 0,
-   "file": "02 Media Sosial/Munajat/ANTRIAN-HARIAN.md"
+   "menit": 4,
+   "file": "02 Media Sosial/Munajat/referensi/GAYA-MUNAJAT-JOURNAL.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 56770,
+   "menit": 56807,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 56924,
+   "menit": 56961,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 15487,
+   "menit": 15523,
    "file": "03 Bisnis & Strategi/Invoice/INV-2026-17-Salam-Setara.pdf"
   }
  },
