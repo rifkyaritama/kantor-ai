@@ -1,5 +1,5 @@
 {
- "diperbarui": "2027-01-02T16:02:42+00:00",
+ "diperbarui": "2027-01-02T16:17:48+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "kerja",
-   "menit": 4,
+   "menit": 0,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "kerja",
-   "menit": 0,
-   "file": "06 Video/Motion Santrigo/isra-mikraj-2027/vo/sidik.json"
+   "menit": 3,
+   "file": "06 Video/Motion Santrigo/isra-mikraj-2027/hasil/cover.png"
   },
   "seno": {
    "status": "kerja",
-   "menit": 4,
+   "menit": 19,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 846,
+   "menit": 862,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "kerja",
-   "menit": 4,
+   "menit": 19,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "kerja",
-   "menit": 4,
+   "menit": 19,
    "file": "01 Website/santrigo-app/src/pages/ArticlesPage.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 848,
+   "menit": 863,
    "file": "01 Website/santrigo-seo/thumbnails/tips-interview-online/thumbnail.jpg"
   },
   "putri": {
    "status": "kerja",
    "menit": 0,
-   "file": "02 Media Sosial/Santrigo/ANTRIAN-HARIAN.md"
+   "file": "02 Media Sosial/Santrigo/Siap Upload/isra-mikraj-2027/jadwal.txt"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 58980,
+   "menit": 58995,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 59134,
+   "menit": 59149,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 108,
+   "menit": 124,
    "file": "03 Bisnis & Strategi/Cari Kerja Remote/~$lowongan-remote-2027-01-02.xlsx"
   }
  },
