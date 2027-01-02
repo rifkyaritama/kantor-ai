@@ -1,5 +1,5 @@
 {
- "diperbarui": "2027-01-02T15:47:36+00:00",
+ "diperbarui": "2027-01-02T16:02:42+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -7,58 +7,58 @@
    "file": "laptop nyala"
   },
   "claude": {
-   "status": "istirahat",
-   "menit": 64,
+   "status": "kerja",
+   "menit": 4,
    "file": "STATUS.md"
   },
   "gemi": {
-   "status": "istirahat",
-   "menit": 65,
-   "file": "06 Video/Clippers/proyek/hormozi-cc-sample/hasil/hormozi-cc-sample-broll.mp4"
+   "status": "kerja",
+   "menit": 0,
+   "file": "06 Video/Motion Santrigo/isra-mikraj-2027/vo/sidik.json"
   },
   "seno": {
-   "status": "istirahat",
-   "menit": 831,
-   "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
+   "status": "kerja",
+   "menit": 4,
+   "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 831,
+   "menit": 846,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
-   "status": "istirahat",
-   "menit": 1455,
+   "status": "kerja",
+   "menit": 4,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
-   "status": "istirahat",
-   "menit": 8511,
-   "file": "01 Website/santrigo-app/src/components/article/artikel.css"
+   "status": "kerja",
+   "menit": 4,
+   "file": "01 Website/santrigo-app/src/pages/ArticlesPage.tsx"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 833,
+   "menit": 848,
    "file": "01 Website/santrigo-seo/thumbnails/tips-interview-online/thumbnail.jpg"
   },
   "putri": {
-   "status": "istirahat",
-   "menit": 70,
-   "file": "02 Media Sosial/Munajat/ANTRIAN-HARIAN.md"
+   "status": "kerja",
+   "menit": 0,
+   "file": "02 Media Sosial/Santrigo/ANTRIAN-HARIAN.md"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 58964,
+   "menit": 58980,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 59119,
+   "menit": 59134,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "istirahat",
-   "menit": 93,
+   "menit": 108,
    "file": "03 Bisnis & Strategi/Cari Kerja Remote/~$lowongan-remote-2027-01-02.xlsx"
   }
  },
