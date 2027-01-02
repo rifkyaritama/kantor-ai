@@ -1,5 +1,5 @@
 {
- "diperbarui": "2027-01-02T11:14:50+00:00",
+ "diperbarui": "2027-01-02T11:29:55+00:00",
  "status": {
   "rifky": {
    "status": "kerja",
@@ -8,57 +8,57 @@
   },
   "claude": {
    "status": "istirahat",
-   "menit": 77,
+   "menit": 92,
    "file": "STATUS.md"
   },
   "gemi": {
    "status": "istirahat",
-   "menit": 102,
+   "menit": 117,
    "file": "06 Video/Motion Munajat/QUOTES-DAN-MOTION.md"
   },
   "seno": {
    "status": "istirahat",
-   "menit": 559,
+   "menit": 574,
    "file": "01 Website/rifkyaritama-seo/antrean-artikel.md"
   },
   "laras": {
    "status": "istirahat",
-   "menit": 559,
+   "menit": 574,
    "file": "01 Website/rifkyaritama-seo/log-automasi.md"
   },
   "bima": {
    "status": "istirahat",
-   "menit": 1182,
+   "menit": 1198,
    "file": "01 Website/santrigo-seo/log-indeks.md"
   },
   "dimas": {
    "status": "istirahat",
-   "menit": 8238,
+   "menit": 8253,
    "file": "01 Website/santrigo-app/src/components/article/artikel.css"
   },
   "nadia": {
    "status": "istirahat",
-   "menit": 560,
+   "menit": 575,
    "file": "01 Website/santrigo-seo/thumbnails/tips-interview-online/thumbnail.jpg"
   },
   "putri": {
    "status": "istirahat",
-   "menit": 102,
+   "menit": 117,
    "file": "02 Media Sosial/Munajat/Draft Konten/HOOK-preview/MT27.png"
   },
   "fajar": {
    "status": "istirahat",
-   "menit": 58692,
+   "menit": 58707,
    "file": "02 Media Sosial/Santri Sekamar/AGENTS.md"
   },
   "bayu": {
    "status": "istirahat",
-   "menit": 58846,
+   "menit": 58861,
    "file": "02 Media Sosial/Santri Sekamar/episodes/EP02-ucup-koperasi/vo-gabungan.wav"
   },
   "arga": {
    "status": "kerja",
-   "menit": 1,
+   "menit": 16,
    "file": "03 Bisnis & Strategi/upwork-profil-draf.md"
   }
  },
